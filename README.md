@@ -24,13 +24,13 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
 <p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
-<p>I built this C++17 library for rigid-body dynamics, gravity compensation, and impedance and admittance control. In SerialArm Studio, I can check joint mappings, identify dynamic parameters, and tune gains for a new arm.</p>
+<p>My C++17 library handles arm dynamics, gravity compensation, and impedance and admittance control. SerialArm Studio helps me check joint mappings, identify model parameters, and tune gains.</p>
 <p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core/blob/main/README_en.md#quick-start">Getting started</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux packages</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
 <p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>I built ATIL Robot Studio to connect ROS 2 subsystems and reuse tasks across robots. Behavior trees sequence actions, and hierarchical state machines track progress. After a run, I can review feedback, photos, and diagnostics for each step.</p>
+<p>I built ATIL Robot Studio to coordinate ROS 2 subsystems. Behavior trees sequence actions, hierarchical state machines track progress, and run logs capture feedback, photos, and diagnostics.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">Studio guide</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux packages</a></sub></p>
 </td>
 </tr>
@@ -38,14 +38,14 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
 <p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0D9488?style=flat-square" alt="Swerve Drive" /></p>
-<p>Atlas is my most complete MCU project. My STM32 firmware coordinates the swerve drive, five-axis arm, and suction gripper across RC, teleoperation, and autonomous modes. I wrote the YASMIN mission logic on the Pi and plan to keep using Atlas in competition.</p>
+<p>Atlas is my most complete MCU project. My STM32 firmware coordinates a swerve drive, five-axis arm, and suction gripper across RC, teleoperation, and autonomous modes. I also wrote the YASMIN mission logic. I plan to use Atlas again in competition.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_control.c">Control logic</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_fsm.c">State machine</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 Three-Axis Gimbal</a></h3>
 <p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
-<p>I’m refining a three-axis stabilizer that combines attitude estimates from a BMI088 IMU with motor encoder feedback. After I reposition the gimbal by hand, the controller checks feedback and mechanical limits, clears the old target, and resumes stabilization at the new orientation.</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">Attitude estimation</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">Control loop</a></sub></p>
+<p>I’m refining a three-axis stabilizer. A Mahony filter estimates orientation from BMI088 readings. After manual aiming, the controller checks encoder feedback and joint limits, then holds the new orientation.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">Attitude</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">Control loop</a></sub></p>
 </td>
 </tr>
 </table>
@@ -69,19 +69,19 @@ I build agricultural robots at South China Agricultural University. I work on ma
 
 <table width="100%">
 <tr>
-<th width="50%">Inspection simulation · In progress</th>
-<th width="50%">Shared infrastructure · MCU</th>
+<th width="50%">Simulation · In progress</th>
+<th width="50%">Shared MCU software</th>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
-<p>I lead our plant inspection project in ROS 2 and MuJoCo. We used ATIL to capture six views across two stops and tested how the system detects missing photos. In a separate simulation, I used SerialArm-Core to let the wrist yield on contact with a column and realign for the shot.</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">Simulation results</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">Compliant control</a></sub></p>
+<p>I lead our plant inspection project in ROS 2 and MuJoCo. We captured six views at two stops in ATIL and tested missing photo detection. In a separate simulation, SerialArm-Core let the wrist yield against a column and realign for the shot.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">Test results</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">Compliance</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></strong></p>
-<p>I maintain shared motor, RC receiver, and IMU drivers for AgroTech. Each robot project provides its own board support, mounting parameters, and control logic. In Longinus, I started adapting parts of the Atlas chassis code to use the SDK. That integration is still incomplete.</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus integration</a></sub></p>
+<p>I maintain shared motor, RC receiver, and IMU drivers. Each robot keeps its own board support and control logic. In Longinus, I started adapting parts of the Atlas chassis code to this SDK. Integration is still incomplete.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus</a></sub></p>
 </td>
 </tr>
 </table>

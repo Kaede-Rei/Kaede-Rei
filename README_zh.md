@@ -24,13 +24,13 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
 <p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
-<p>我为串联机械臂开发的 C++17 控制内核，提供刚体动力学、重力补偿、阻抗与导纳控制。接入新机械臂时，可以在 SerialArm Studio 中核对关节映射、辨识动力学参数并整定控制增益</p>
+<p>我为串联机械臂开发的 C++17 控制内核，提供刚体动力学、重力补偿、阻抗与导纳控制。在 SerialArm Studio 中可以核对关节映射、辨识动力学参数并整定增益</p>
 <p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core#快速开始">接入指南</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux 下载</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
 <p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>我开发 ATIL Robot Studio，让不同的 ROS 2 机器人接入各自的设备与任务。行为树编排动作，层级状态机管理运行状态。任务结束后，可以回看每一步的反馈、照片和诊断记录</p>
+<p>我开发 ATIL Robot Studio 来协调 ROS 2 子系统。行为树编排动作，层级状态机管理运行状态，每次运行后都能回看各步骤的反馈、照片和诊断记录</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux 下载</a></sub></p>
 </td>
 </tr>
@@ -38,13 +38,13 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
 <p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0D9488?style=flat-square" alt="Swerve Drive" /></p>
-<p>这是我目前最完整的 MCU 工程。我在 STM32 上协调舵轮底盘、五轴机械臂和吸盘，处理遥控、主从遥操作与自主控制之间的切换，也在树莓派上用 YASMIN 实现了比赛任务状态机。后续比赛我计划继续使用 Atlas</p>
+<p>这是我目前最完整的 MCU 工程。我用 STM32 协调舵轮底盘、五轴机械臂与吸盘，实现遥控、主从遥操作与自主控制之间的切换。比赛任务用 YASMIN 编排，后续比赛我计划继续使用 Atlas</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_control.c">控制逻辑</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_fsm.c">模式切换</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 三轴增稳云台</a></h3>
 <p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
-<p>我正在完善三轴增稳控制，用 BMI088 的陀螺仪和加速度计估计姿态，结合电机编码器反馈计算各轴修正量。手动重瞄后，控制器检查反馈与机械限位，清除旧目标，按当前朝向恢复增稳</p>
+<p>我正在完善三轴增稳控制，用 Mahony 算法从 BMI088 数据估计姿态，结合编码器反馈计算各轴修正量。手动重瞄后，控制器检查电机反馈与机械限位，按当前朝向恢复增稳</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">姿态估计</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">三轴控制</a></sub></p>
 </td>
 </tr>
@@ -75,12 +75,12 @@
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
-<p>我负责协会的花草巡检项目，目前在 ROS 2 和 MuJoCo 中联调移动底盘、机械臂与腕部相机。我们用 ATIL 完成了两站六视角拍摄，并测试了缺拍检测。在另一组仿真中，我接入 SerialArm-Core，让腕部碰到立柱后让开，越过柱边再回正拍照</p>
+<p>我负责协会的花草巡检项目，在 ROS 2 和 MuJoCo 中联调整机。我们用 ATIL 完成两站六视角拍摄，并验证缺拍检测。另一组仿真中，我用 SerialArm-Core 让腕部触柱后退让，越过柱边再回正拍照</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">仿真记录</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">柔顺控制</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></strong></p>
-<p>我把电机、遥控器和 IMU 驱动整理成协会项目共用的模块。各项目负责板级适配、机械安装参数和控制逻辑。在 Longinus 中，我尝试让 Atlas 的部分底盘代码接入公共 SDK，这项改进尚未完成</p>
+<p>我把电机、遥控器和 IMU 驱动整理成协会共用的模块，各项目负责板级适配、机械安装参数和控制逻辑。在 Longinus 中，我尝试让 Atlas 的部分底盘代码接入公共 SDK，这项改进尚未完成</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">架构说明</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus 接入计划</a></sub></p>
 </td>
 </tr>

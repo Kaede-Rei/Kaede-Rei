@@ -61,7 +61,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <details>
 <summary>📐 Hand–Eye Calibration Workbench</summary>
 
-<p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="Handeye Calibration — camera and robot data inputs" width="100%" /></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="Hand–eye calibration with camera and robot inputs" width="100%" /></a></p>
 
 </details>
 
@@ -104,7 +104,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 
 </details>
 
-## 🧰 Technical Stacks
+## 🧰 Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/C-555555?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" />
@@ -115,6 +115,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&amp;logo=ros&amp;logoColor=white" alt="ROS 2" />
   <img src="https://img.shields.io/badge/MoveIt%202-7C3AED?style=flat-square" alt="MoveIt 2" />
   <img src="https://img.shields.io/badge/ros2__control-2563EB?style=flat-square" alt="ros2_control" />
+  <img src="https://img.shields.io/badge/MuJoCo-0D9488?style=flat-square" alt="MuJoCo" />
   <img src="https://img.shields.io/badge/Pinocchio-059669?style=flat-square" alt="Pinocchio" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/LeRobot-B45309?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="LeRobot" />
@@ -127,16 +128,15 @@ I build agricultural robots at South China Agricultural University. I work on ma
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
 </p>
 
-
-- **🦾 Robotic arms:** kinematics and rigid-body dynamics (Pinocchio), model and dynamics calibration, joint control and gravity compensation, ROS 2 / MoveIt 2, hand–eye calibration, and RGB-D integration; exploring teleoperation, demonstrations, and imitation learning
-- **⚙️ Embedded software:** STM32, CAN / UART / SPI, actuator and IMU interfaces, swerve-drive and five-axis arm control, RC inputs and teleoperation, IMU/odometry processing, local pose estimation, PID, hierarchical state machines, control authority, timeouts, and faults
-- **🧩 System integration:** Linux and ROS 2, MCU–host communication, coordinate frames and interface contracts, task state machines and behavior trees, configuration, diagnostics, and deployment
+- **🦾 Manipulation** · Kinematics, rigid-body dynamics, gravity compensation, impedance and admittance control, parameter identification, hand–eye calibration, and teleoperation
+- **⚙️ Embedded control** · Motor and IMU drivers, CAN / UART / SPI, attitude estimation, swerve kinematics, real-time scheduling, and switching between control sources
+- **🧩 System integration** · MCU–host communication, ROS 2 interfaces, coordinate transforms, physics simulation, hierarchical state machines, and behavior trees
 
 ## 🌱 AgroTech-SCAU
 
-As one of the association's leads, I combine hands-on development with technical coordination: project architecture, shared infrastructure, module interfaces, integration and debugging, engineering standards, documentation, and technical guidance.
+As one of [AgroTech’s leads](https://github.com/AgroTech-SCAU), I write code and test robots with the team. I also work with project leads to define module interfaces, test methods, and deliverables.
 
-I also study mechanics, computer vision, and mobile navigation to support system-level decisions and collaboration across the team. My main development focus remains robotic arms, embedded software, and system integration.
+For the [handheld scanner](https://github.com/AgroTech-SCAU/Handheld-scanner/pull/8), I documented how to verify hardware synchronization and which mapping tests could run in parallel with the hardware build. I also maintain our [public project index](https://github.com/AgroTech-SCAU/.github/pull/2) and write engineering guides and learning materials.
 
 <details>
 <summary>🗃️ Earlier Work & Learning</summary>

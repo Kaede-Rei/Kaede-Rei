@@ -61,7 +61,7 @@
 <details>
 <summary>📐 手眼标定工作台</summary>
 
-<p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="Handeye Calibration — camera and robot data inputs" width="100%" /></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="手眼标定工作台的相机与机器人数据接入" width="100%" /></a></p>
 
 </details>
 
@@ -115,6 +115,7 @@
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&amp;logo=ros&amp;logoColor=white" alt="ROS 2" />
   <img src="https://img.shields.io/badge/MoveIt%202-7C3AED?style=flat-square" alt="MoveIt 2" />
   <img src="https://img.shields.io/badge/ros2__control-2563EB?style=flat-square" alt="ros2_control" />
+  <img src="https://img.shields.io/badge/MuJoCo-0D9488?style=flat-square" alt="MuJoCo" />
   <img src="https://img.shields.io/badge/Pinocchio-059669?style=flat-square" alt="Pinocchio" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/LeRobot-B45309?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="LeRobot" />
@@ -127,16 +128,15 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
 </p>
 
-
-- **🦾 机械臂**：运动学与刚体动力学（Pinocchio）、模型与动力学标定、关节控制与重力补偿、ROS 2 / MoveIt 2、手眼标定与 RGB-D 集成；进一步探索遥操作、示范采集与模仿学习
-- **⚙️ 电控 / 嵌入式软件**：STM32、CAN / UART / SPI、执行器与 IMU 接口、舵轮底盘与五轴机械臂运控、遥控器与遥操作、IMU 与里程计处理、局部位姿估计、PID 与层级状态机，以及控制权、超时与故障管理
-- **🧩 系统集成**：Linux 与 ROS 2、MCU–主机通信、坐标系与接口契约、任务状态机与行为树、配置管理、运行诊断与整机部署
+- **🦾 机械臂** · 运动学与刚体动力学、重力补偿、阻抗与导纳控制、动力学辨识、手眼标定与遥操作
+- **⚙️ 嵌入式控制** · 电机与 IMU 驱动、CAN / UART / SPI、姿态估计、舵轮运动学、实时调度与控制权切换
+- **🧩 系统集成** · MCU 与主机通信、ROS 2 接口、坐标变换、物理仿真、层级状态机与行为树
 
 ## 🌱 AgroTech-SCAU
 
-作为协会主要负责人之一，我同时参与具体代码开发与技术组织，包括项目架构、公共基础设施、模块接口协调、系统联调、工程规范、文档与成员技术指导
+作为[协会](https://github.com/AgroTech-SCAU)主要负责人之一，我参与项目开发和整机联调，也和各项目负责人一起确定模块接口、测试方法与交付内容
 
-也为整机方案讨论和跨方向协作补充机械、视觉与移动导航方面的理论知识；主要开发方向仍是机械臂、电控与系统集成
+在[手持扫描仪项目](https://github.com/AgroTech-SCAU/Handheld-scanner/pull/8)中，我把硬件同步和基础平台搭建列为当前目标，单独列出可以并行验证的建图工作。我也维护协会的[公开项目导航](https://github.com/AgroTech-SCAU/.github/pull/2)，整理工程文档与学习资料
 
 <details>
 <summary>🗃️ 历史项目与学习探索</summary>

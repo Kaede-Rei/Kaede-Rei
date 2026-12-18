@@ -1,4 +1,4 @@
-<!-- visual-profile-v2 -->
+<!-- visual-profile-v3 -->
 <p align="right"><a href="README_zh.md">中文</a> · <strong>English</strong></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C55%3A6D28D9%2C100%3A0D9488&amp;height=190&amp;section=header&amp;text=Kaede%20Rei&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Robotics%20Developer&amp;descSize=18&amp;descAlignY=59&amp;animation=fadeIn" alt="Kaede Rei — Robotics Developer" width="100%" /></p>
 <p align="center">
@@ -15,42 +15,37 @@
 
 ## 👋 About Me
 
-I develop robotic-arm software, embedded control systems, and robot integration frameworks, with hands-on work in agricultural robotics and real hardware. My work spans models, drivers, and control through calibration, task orchestration, and deployment.
-
-I aim to turn implementations for individual robots into general-purpose cores, portable modules, and reusable interfaces that future projects can build on.
+I build agricultural robots at South China Agricultural University. I work on manipulator control, embedded firmware, and system integration. When I move a controller to a new robot, I want to reuse the algorithms and know exactly what to recalibrate.
 
 ## 🚀 Featured Work
 
-These projects pursue **general-purpose architectures, portability, and reuse across robot projects**. They span my personal and AgroTech-SCAU repositories, where I lead development or contribute as a primary code author.
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
-<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics%20Core-7C3AED?style=flat-square" alt="Dynamics Core" /></p>
-<p>Building a general-purpose, extensible C++17 dynamics core for serial manipulators, separating rigid-body dynamics, gravity compensation, and calibration from specific robot models, actuator backends, and upper-level frameworks.</p>
-<p>Robot profiles and shared hardware interfaces support adaptation to different arms, with impedance/admittance control, Python bindings, and ROS 2 / ros2_control / MoveIt 2 integration. SerialArm Studio provides model, calibration, control, and diagnostic workflows. Linux packages are available in <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases">Releases</a>.</p>
+<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
+<p>I built this C++17 library for rigid-body dynamics, gravity compensation, and impedance and admittance control. In SerialArm Studio, I can check joint mappings, identify dynamic parameters, and tune gains for a new arm.</p>
+<p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core/blob/main/README_en.md#quick-start">Getting started</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux packages</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
-<p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20%2B%205--DOF%20Arm-0D9488?style=flat-square" alt="Swerve + 5-DOF Arm" /></p>
-<p>An embedded software baseline already iterated and reused across multiple wheeled competition robots, with continued work on portability and adaptation through configuration. It covers <strong>swerve-drive chassis control, five-axis arm motion control, RC receiver integration, and leader–follower teleoperation</strong>.</p>
-<p>My work refines reusable boundaries around MCU drivers, communication, kinematics, scheduling, state machines, control authority, and faults to support different robot configurations. I also implemented the YASMIN mission state machine.</p>
-<p>Atlas is retained as an archived baseline, with code carried forward into <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus">Longinus</a> and related Competition-Robot-2026 projects.</p>
+<h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
+<p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
+<p>I built ATIL Robot Studio to connect ROS 2 subsystems and reuse tasks across robots. Behavior trees sequence actions, and hierarchical state machines track progress. After a run, I can review feedback, photos, and diagnostics for each step.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">Studio guide</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux packages</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></h3>
-<p><img src="https://img.shields.io/badge/MCU%20SDK-0D9488?style=flat-square" alt="MCU SDK" /> <img src="https://img.shields.io/badge/Drivers%20%26%20Architecture-334155?style=flat-square" alt="Drivers &amp; Architecture" /></p>
-<p>A shared MCU SDK developed with portability across projects and MCU platforms as a design goal, separating drivers, utilities, and kinematics from specific HALs, boards, and application logic.</p>
-<p>Platform interfaces, project-side assembly, and layered boundaries let new devices and boards connect through adapters, while shared conventions cover timeouts, stops, and fault handling.</p>
+<h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
+<p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0D9488?style=flat-square" alt="Swerve Drive" /></p>
+<p>Atlas is my most complete MCU project. My STM32 firmware coordinates the swerve drive, five-axis arm, and suction gripper across RC, teleoperation, and autonomous modes. I wrote the YASMIN mission logic on the Pi and plan to keep using Atlas in competition.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_control.c">Control logic</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_fsm.c">State machine</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
-<p><img src="https://img.shields.io/badge/HSM%20%2B%20Behavior%20Tree-2563EB?style=flat-square" alt="HSM + Behavior Tree" /> <img src="https://img.shields.io/badge/Developing-B45309?style=flat-square" alt="Developing" /></p>
-<p>Building a general-purpose integration framework for different robots and tasks. Shared capability interfaces and adapters connect manipulation, vision, navigation, and embedded backends, reducing task logic's dependence on any single project's implementation.</p>
-<p>ATIL Robot Studio provides visual state orchestration, behavior-tree task design, and runtime diagnostics. Under active development, with capability-level mocks and an existing behavior-tree execution path; hardware integration progresses through project-specific validation.</p>
+<h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 Three-Axis Gimbal</a></h3>
+<p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
+<p>I’m refining a three-axis stabilizer that combines attitude estimates from a BMI088 IMU with motor encoder feedback. After I reposition the gimbal by hand, the controller checks feedback and mechanical limits, clears the old target, and resumes stabilization at the new orientation.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">Attitude estimation</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">Control loop</a></sub></p>
 </td>
 </tr>
 </table>

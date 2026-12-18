@@ -1,4 +1,4 @@
-<!-- visual-profile-v2 -->
+<!-- visual-profile-v3 -->
 <p align="right"><strong>中文</strong> · <a href="README.md">English</a></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C55%3A6D28D9%2C100%3A0D9488&amp;height=190&amp;section=header&amp;text=Kaede%20Rei&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Robotics%20Developer&amp;descSize=18&amp;descAlignY=59&amp;animation=fadeIn" alt="Kaede Rei — Robotics Developer" width="100%" /></p>
 <p align="center">
@@ -15,42 +15,37 @@
 
 ## 👋 关于我
 
-我主要开发机械臂控制软件、机器人嵌入式系统与整机集成框架，围绕农业机器人和真实硬件开展工程实践；关注从模型、驱动与控制，到标定、任务编排和部署的完整开发过程
+我在华南农业大学做农业机器人，主要开发机械臂控制软件、嵌入式固件和整机集成工具。把控制器移植到下一台机器人时，我希望能沿用已有算法，也能清楚地知道哪些参数需要重新标定
 
-希望把具体机器人中的实现逐步沉淀为通用内核、可移植模块与可复用接口，让新的机器人项目能在已有能力上继续构建
+## 🚀 代表项目
 
-## 🚀 代表工作
-
-以下项目围绕 **通用化、可移植性与跨项目复用** 持续建设，覆盖我的个人与协会仓库；我在其中主导开发或承担主要代码贡献
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
-<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics%20Core-7C3AED?style=flat-square" alt="Dynamics Core" /></p>
-<p>以构建通用、可扩展的 C++17 机械臂动力学内核为目标，围绕刚体动力学、重力补偿与动力学标定，将核心能力与具体机器人模型、执行器后端及上层框架解耦</p>
-<p>通过 Robot Profile 与统一硬件接口适配不同机械臂，提供阻抗与导纳控制、Python Binding 及 ROS 2 / ros2_control / MoveIt 2 接入；配套 SerialArm Studio 组织模型、标定、控制与诊断流程；Linux 安装包见 <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases">Releases</a></p>
+<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
+<p>我为串联机械臂开发的 C++17 控制内核，提供刚体动力学、重力补偿、阻抗与导纳控制。接入新机械臂时，可以在 SerialArm Studio 中核对关节映射、辨识动力学参数并整定控制增益</p>
+<p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core#快速开始">接入指南</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux 下载</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
-<p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20%2B%205--DOF%20Arm-0D9488?style=flat-square" alt="Swerve + 5-DOF Arm" /></p>
-<p>已在多台比赛轮式机器人上迭代与复用的嵌入式软件基线，持续面向通用化与配置化适配完善，核心覆盖 <strong>舵轮底盘控制、五轴机械臂运动控制、遥控器接入与主从遥操作</strong></p>
-<p>围绕 MCU 驱动与通信、运动学与控制调度、状态机、控制权及故障处理完善复用边界，适配不同整车配置；整机层也实现了 YASMIN 任务状态机</p>
-<p>Atlas 现作为归档基线保留，相关代码迁移至 <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus">Longinus</a> 等 Competition-Robot-2026 项目继续演进</p>
+<h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
+<p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
+<p>我开发 ATIL Robot Studio，让不同的 ROS 2 机器人接入各自的设备与任务。行为树编排动作，层级状态机管理运行状态。任务结束后，可以回看每一步的反馈、照片和诊断记录</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux 下载</a></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></h3>
-<p><img src="https://img.shields.io/badge/MCU%20SDK-0D9488?style=flat-square" alt="MCU SDK" /> <img src="https://img.shields.io/badge/Drivers%20%26%20Architecture-334155?style=flat-square" alt="Drivers &amp; Architecture" /></p>
-<p>以跨项目、跨 MCU 平台复用为目标，将设备驱动、基础模块与运动学算法从具体 HAL、板卡和项目业务中分离，逐步形成公共嵌入式软件基础</p>
-<p>围绕平台接口、项目侧装配与分层边界组织设备 SDK 和通信能力，使新设备、新板卡能通过适配接入；同时统一超时、停止与故障处理约定</p>
+<h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
+<p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0D9488?style=flat-square" alt="Swerve Drive" /></p>
+<p>这是我目前最完整的 MCU 工程。我在 STM32 上协调舵轮底盘、五轴机械臂和吸盘，处理遥控、主从遥操作与自主控制之间的切换，也在树莓派上用 YASMIN 实现了比赛任务状态机。后续比赛我计划继续使用 Atlas</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_control.c">控制逻辑</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_fsm.c">模式切换</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
-<p><img src="https://img.shields.io/badge/HSM%20%2B%20Behavior%20Tree-2563EB?style=flat-square" alt="HSM + Behavior Tree" /> <img src="https://img.shields.io/badge/Developing-B45309?style=flat-square" alt="Developing" /></p>
-<p>以构建面向不同机器人与作业任务的通用集成框架为目标，通过统一能力接口与适配器连接机械臂、视觉、导航和电控后端，减少任务流程对单个项目实现的依赖</p>
-<p>配套 ATIL Robot Studio 提供可视化状态编排、行为树任务设计与运行诊断入口；目前持续开发中，已有能力层 Mock 与行为树执行路径，真机接入按实际验证进度推进</p>
+<h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 三轴增稳云台</a></h3>
+<p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
+<p>我正在完善三轴增稳控制，用 BMI088 的陀螺仪和加速度计估计姿态，结合电机编码器反馈计算各轴修正量。手动重瞄后，控制器检查反馈与机械限位，清除旧目标，按当前朝向恢复增稳</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">姿态估计</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">三轴控制</a></sub></p>
 </td>
 </tr>
 </table>

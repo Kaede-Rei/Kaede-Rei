@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Embedded%20Software-0D9488?style=for-the-badge" alt="Embedded Software" />
   <img src="https://img.shields.io/badge/System%20Integration-2563EB?style=for-the-badge" alt="System Integration" />
 </p>
-<p align="center"><strong>🤖 机器人开发者</strong><br />🎓 华南农业大学本科生 &nbsp; · &nbsp; 🌱 AgroTech-SCAU 主要负责人之一</p>
+<p align="center"><strong>🤖 机器人开发者</strong><br />🎓 华南农业大学本科生 &nbsp; · &nbsp; 🌱 AgroTech-SCAU 会长层成员</p>
 <p align="center">
   <a href="https://kaede-rei.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
   <a href="mailto:kaerei86@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
@@ -15,7 +15,7 @@
 
 ## 👋 关于我
 
-我在华南农业大学做农业机器人，主要开发机械臂控制软件、嵌入式固件和整机集成工具。把控制器移植到下一台机器人时，我希望能沿用已有算法，也能清楚地知道哪些参数需要重新标定
+我在华南农业大学做农业机器人，主要开发**机械臂控制软件和 MCU 固件**。我为机械臂建立动力学模型、标定参数、调试关节控制，也为移动机器人编写电机驱动和整车控制逻辑
 
 ## 🚀 代表项目
 
@@ -30,7 +30,7 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
 <p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>我在 ATIL Robot Studio 中接入 ROS 2 子系统，用行为树编排动作，用层级状态机管理运行状态。每次运行后都能回看各步骤的反馈、照片和诊断记录</p>
+<p>我开发 ATIL Robot Studio 的任务运行模块，接入 ROS 2 子系统，用行为树编排动作、用层级状态机管理运行状态。任务取消后，运行模块还会核对设备的停止回执</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux 下载</a></sub></p>
 </td>
 </tr>
@@ -44,7 +44,7 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 三轴增稳云台</a></h3>
 <p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
-<p>我正在完善三轴增稳控制，用 Mahony 算法从 BMI088 数据估计姿态，结合编码器反馈计算各轴修正量。手动重瞄后，控制器检查电机反馈与机械限位，按当前朝向恢复增稳</p>
+<p>我在云台团队中开发 STM32 固件，处理电机上电握手、手动重瞄和三轴增益整定。重新接管时，控制器先检查反馈与机械限位，再按当前朝向恢复增稳</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">姿态估计</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">三轴控制</a></sub></p>
 </td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
-<p>我负责花草巡检项目，在 ROS 2 和 MuJoCo 中把协会已有的导航系统与机械臂、腕部相机联调。我们用 ATIL 完成两站六视角拍摄并验证缺拍检测。在另一组仿真中，我用 SerialArm-Core 测试腕部触柱后的柔顺退让与回正</p>
+<p>我负责花草巡检项目，和团队在 ROS 2 与 MuJoCo 中联调协会已有的导航系统、机械臂和腕部相机。我们用 ATIL 完成两站六视角拍摄并验证缺拍检测。在另一组仿真中，我用 SerialArm-Core 测试腕部触柱后的柔顺退让与回正</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">仿真记录</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">柔顺控制</a></sub></p>
 </td>
 <td width="50%" valign="top">
@@ -73,13 +73,13 @@
 
 ## 🗺️ 项目地图
 
-| 项目 | 方向与主要工作 |
+| 项目 | 我的分工与贡献 |
 | --- | --- |
-| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | 同步采集相机与机械臂数据，诊断求解结果并独立验证手眼外参 |
-| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | 在 MoveIt 2 和 MuJoCo 中调试连续采摘轨迹与夹爪接触，接入 RGB-D 数据和规划场景 |
-| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | 双臂遥操作、示范采集、LeRobot 硬件适配与模仿学习策略部署实验 |
-| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | HX-10HM 与 RM65-B 主从遥操作，包含关节映射、归零和重力补偿 |
-| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | STM32H723 四舵轮底盘控制，改进舵角选择逻辑，减少边界附近的错误反向 |
+| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | **工具开发** · 接入 ROS 2 相机与机械臂位姿数据，实现求解诊断和独立几何验证 |
+| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | **采摘控制负责人** · 调试连续采摘轨迹与夹爪动作，协作开发[仿真目标接口](https://github.com/AgroTech-SCAU/Tomato-Perception/commit/704e880) |
+| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | **遥操作模块开发** · 开发 HX-10HM 与 RM65-B 双臂遥操作，处理关节映射、启动条件和主臂反馈 |
+| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | **底盘电控协作** · 实现转向电机冷启动归零，修正舵角选择逻辑，减少边界附近的错误反向 |
+| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | **个人实验** · 双臂遥操作、示范采集、LeRobot 硬件适配与模仿学习策略部署 |
 
 <details>
 <summary>🛠️ 辅助工具与设备接口</summary>
@@ -202,7 +202,9 @@
 
 ## 🌱 AgroTech-SCAU
 
-作为 [AgroTech 智能机械协会](https://github.com/AgroTech-SCAU) 会长层成员，我主要统筹项目、协调各组协作。个人开发集中在机械臂控制和 MCU 固件
+**项目统筹** · 作为 [AgroTech 智能机械协会](https://github.com/AgroTech-SCAU) 会长层成员，我和各项目负责人一起梳理进度，协调跨组分工和资源，跟进需要各组共同解决的问题。我也维护协会的[项目导航](https://github.com/AgroTech-SCAU/.github/pull/2)与[仓库模板](https://github.com/AgroTech-SCAU/AgroTech-Repository-Template)
+
+**个人开发** · 我曾负责自研串联机械臂控制与动力学平台、番茄采收机器人的控制部分。MCU 方面，我主要做 Atlas 整车控制和三轴云台固件，并维护协会共用的[电机与传感器驱动](https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard)
 
 <details>
 <summary>🗃️ 历史项目与学习探索</summary>

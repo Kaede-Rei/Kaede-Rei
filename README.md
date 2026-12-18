@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Embedded%20Software-0D9488?style=for-the-badge" alt="Embedded Software" />
   <img src="https://img.shields.io/badge/System%20Integration-2563EB?style=for-the-badge" alt="System Integration" />
 </p>
-<p align="center"><strong>🤖 Robotics Developer</strong><br />🎓 SCAU Undergraduate &nbsp; · &nbsp; 🌱 AgroTech-SCAU Lead</p>
+<p align="center"><strong>🤖 Robotics Developer</strong><br />🎓 SCAU Undergraduate &nbsp; · &nbsp; 🌱 AgroTech-SCAU Leadership Team</p>
 <p align="center">
   <a href="https://kaede-rei.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
   <a href="mailto:kaerei86@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I build agricultural robots at South China Agricultural University. I work on manipulator control, embedded firmware, and system integration. When I move a controller to a new robot, I want to reuse the algorithms and know exactly what to recalibrate.
+I work on agricultural robots at South China Agricultural University. My main focus is **robot arm control and MCU firmware**. I model and calibrate arms, write motor and sensor drivers, and build control software for mobile robots. I also use ROS 2 for system integration.
 
 ## 🚀 Featured Work
 
@@ -30,7 +30,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
 <p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>My work on ATIL Robot Studio focuses on ROS 2 integration and task execution. I use behavior trees to sequence actions and hierarchical state machines to track progress. Run logs capture feedback, photos, and diagnostics.</p>
+<p>I develop the task runtime in ATIL Robot Studio. It dispatches ROS 2 tasks, sequences actions with behavior trees, and tracks execution with hierarchical state machines. When a task is canceled, the runtime checks for stop acknowledgments.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">Studio guide</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux packages</a></sub></p>
 </td>
 </tr>
@@ -44,7 +44,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 Three-Axis Gimbal</a></h3>
 <p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
-<p>I’m refining a three-axis stabilizer. A Mahony filter estimates orientation from BMI088 readings. After manual aiming, the controller checks encoder feedback and joint limits, then holds the new orientation.</p>
+<p>I work on the gimbal team’s STM32 firmware. I implemented manual aiming, fixed motor handshakes at startup, and tuned the three axes. On takeover, the controller checks feedback and joint limits before stabilizing at the new orientation.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">Attitude</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">Control loop</a></sub></p>
 </td>
 </tr>
@@ -60,7 +60,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
-<p>I lead our plant inspection project. I integrated AgroTech’s existing navigation system with the arm and wrist camera in ROS 2 and MuJoCo. We captured six views at two stops in ATIL and tested for missing photos. Separately, I used SerialArm-Core to simulate the wrist yielding on contact and realigning.</p>
+<p>I lead our plant inspection project. Our team integrated AgroTech’s existing navigation system with the arm and wrist camera in ROS 2 and MuJoCo. We captured six views at two stops in ATIL and tested for missing photos. Separately, I used SerialArm-Core to simulate the wrist yielding on contact and realigning.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">Test results</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">Compliance</a></sub></p>
 </td>
 <td width="50%" valign="top">
@@ -73,13 +73,13 @@ I build agricultural robots at South China Agricultural University. I work on ma
 
 ## 🗺️ Project Map
 
-| Project | Focus & Main Contributions |
+| Project | My role and contributions |
 | --- | --- |
-| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | Synchronized camera and arm sampling, solver diagnostics, and independent validation of hand–eye calibration |
-| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | MoveIt 2 planning, RGB-D scene integration, and simulated gripper contact along continuous picking trajectories |
-| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | Bimanual teleoperation, demonstration collection, LeRobot integration, and policy deployment experiments |
-| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | HX-10HM and RM65-B teleoperation with joint mapping, homing, and gravity compensation |
-| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | Four-wheel steering on STM32H723, including steering angle selection to reduce unwanted reversals near joint limits |
+| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | **Tool development** · Connected ROS 2 camera and arm pose inputs and implemented solver diagnostics and independent geometric validation. |
+| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | **Picking control lead** · Tested picking trajectories and gripper contact, and contributed to the [simulated target interface](https://github.com/AgroTech-SCAU/Tomato-Perception/commit/704e880). |
+| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | **Teleoperation contributor** · Implemented HX-10HM and RM65-B teleoperation, including joint mapping, startup checks, and leader arm feedback. |
+| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | **Chassis contributor** · Implemented steering motor homing at startup and corrected angle selection near steering limits. |
+| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | **Personal experiments** · Bimanual teleoperation, demonstration collection, LeRobot integration, and policy deployment. |
 
 <details>
 <summary>🛠️ Supporting tools and device interfaces</summary>
@@ -202,7 +202,9 @@ I build agricultural robots at South China Agricultural University. I work on ma
 
 ## 🌱 AgroTech-SCAU
 
-As part of the [AgroTech-SCAU](https://github.com/AgroTech-SCAU) leadership team, I coordinate projects and help teams work together. My own development work focuses on robot arm control and MCU firmware.
+**Project coordination** · As a member of the [AgroTech-SCAU](https://github.com/AgroTech-SCAU) leadership team, I work with project leads to review progress, coordinate resources, and resolve issues that span multiple teams. I also maintain our [project index](https://github.com/AgroTech-SCAU/.github/pull/2) and [repository template](https://github.com/AgroTech-SCAU/AgroTech-Repository-Template).
+
+**Engineering** · I led work on our serial arm control and dynamics platform and on the control subsystem of our tomato harvester. My MCU work centers on Atlas vehicle control and three-axis gimbal firmware. I also maintain [motor and sensor drivers](https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard) shared across projects.
 
 <details>
 <summary>🗃️ Earlier Work & Learning</summary>

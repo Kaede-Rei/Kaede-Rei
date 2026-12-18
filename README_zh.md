@@ -91,14 +91,11 @@
 
 ## 🧰 技术栈
 
-<p align="center"><strong>编程语言与桌面开发</strong></p>
+<p align="center"><strong>编程语言</strong></p>
 <p align="center">
   <img src="https://img.shields.io/badge/C-425675?style=for-the-badge&amp;logo=c&amp;logoColor=white" height="30" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B17-075BA4?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="30" alt="C++17" />
-  <img src="https://img.shields.io/badge/TypeScript-2563BE?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" height="30" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python-326BA2?style=for-the-badge&amp;logo=python&amp;logoColor=white" height="30" alt="Python" />
-  <img src="https://img.shields.io/badge/React-125E84?style=for-the-badge&amp;logo=react&amp;logoColor=white" height="30" alt="React" />
-  <img src="https://img.shields.io/badge/Electron-204B68?style=for-the-badge&amp;logo=electron&amp;logoColor=white" height="30" alt="Electron" />
 </p>
 
 <p align="center"><strong>机器人与仿真</strong></p>
@@ -107,7 +104,6 @@
   <img src="https://img.shields.io/badge/MoveIt%202-5037AA?style=for-the-badge" height="30" alt="MoveIt 2" />
   <img src="https://img.shields.io/badge/Pinocchio-6835B4?style=for-the-badge" height="30" alt="Pinocchio" />
   <img src="https://img.shields.io/badge/ros2__control-6341C3?style=for-the-badge" height="30" alt="ros2_control" />
-  <img src="https://img.shields.io/badge/Nav2-7242CA?style=for-the-badge" height="30" alt="Nav2" />
   <img src="https://img.shields.io/badge/MuJoCo-513195?style=for-the-badge" height="30" alt="MuJoCo" />
 </p>
 

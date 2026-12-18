@@ -30,7 +30,7 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
 <p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>我开发 ATIL Robot Studio 来协调 ROS 2 子系统。行为树编排动作，层级状态机管理运行状态，每次运行后都能回看各步骤的反馈、照片和诊断记录</p>
+<p>我在 ATIL Robot Studio 中接入 ROS 2 子系统，用行为树编排动作，用层级状态机管理运行状态。每次运行后都能回看各步骤的反馈、照片和诊断记录</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux 下载</a></sub></p>
 </td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
-<p>我负责协会的花草巡检项目，在 ROS 2 和 MuJoCo 中联调整机。我们用 ATIL 完成两站六视角拍摄，并验证缺拍检测。另一组仿真中，我用 SerialArm-Core 让腕部触柱后退让，越过柱边再回正拍照</p>
+<p>我负责花草巡检项目，在 ROS 2 和 MuJoCo 中把协会已有的导航系统与机械臂、腕部相机联调。我们用 ATIL 完成两站六视角拍摄并验证缺拍检测。在另一组仿真中，我用 SerialArm-Core 测试腕部触柱后的柔顺退让与回正</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">仿真记录</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">柔顺控制</a></sub></p>
 </td>
 <td width="50%" valign="top">

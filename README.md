@@ -30,7 +30,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
 <p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>I built ATIL Robot Studio to coordinate ROS 2 subsystems. Behavior trees sequence actions, hierarchical state machines track progress, and run logs capture feedback, photos, and diagnostics.</p>
+<p>My work on ATIL Robot Studio focuses on ROS 2 integration and task execution. I use behavior trees to sequence actions and hierarchical state machines to track progress. Run logs capture feedback, photos, and diagnostics.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">Studio guide</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux packages</a></sub></p>
 </td>
 </tr>
@@ -60,7 +60,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <tr>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
-<p>I lead our plant inspection project in ROS 2 and MuJoCo. We captured six views at two stops in ATIL and tested missing photo detection. In a separate simulation, SerialArm-Core let the wrist yield against a column and realign for the shot.</p>
+<p>I lead our plant inspection project. I integrated AgroTech’s existing navigation system with the arm and wrist camera in ROS 2 and MuJoCo. We captured six views at two stops in ATIL and tested for missing photos. Separately, I used SerialArm-Core to simulate the wrist yielding on contact and realigning.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">Test results</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">Compliance</a></sub></p>
 </td>
 <td width="50%" valign="top">

@@ -92,67 +92,93 @@ I build agricultural robots at South China Agricultural University. I work on ma
 ## 🧰 Tech Stack
 
 <table width="100%">
-<tr><th colspan="2" align="left"><h3><a href="https://kaede-rei.github.io/learning-path/robot-arm-development">🦾 Robot Arm Control</a></h3></th></tr>
+<tr><td colspan="2" align="left"><h3><a href="https://kaede-rei.github.io/learning-path/robot-arm-development">🦾 Robot Arm Development</a></h3><p>When bringing up an arm, I check the joint-to-motor mapping, calibrate the gravity model from measurements, then replay trajectories to check tracking error.</p></td></tr>
 <tr>
 <td width="23%"><strong>Modeling</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Kinematics-6242AD?style=flat-square" height="27" alt="Kinematics" /> <img src="https://img.shields.io/badge/Dynamics-6242AD?style=flat-square" height="27" alt="Dynamics" /> <img src="https://img.shields.io/badge/Parameter%20Identification-6242AD?style=flat-square" height="27" alt="Parameter Identification" /></td>
+<td width="77%"><img src="https://img.shields.io/badge/URDF%20%26%20Xacro-6242AD?style=flat-square" height="27" alt="URDF & Xacro" /> <img src="https://img.shields.io/badge/Kinematics-6242AD?style=flat-square" height="27" alt="Kinematics" /> <img src="https://img.shields.io/badge/Rigid%20Body%20Dynamics-6242AD?style=flat-square" height="27" alt="Rigid Body Dynamics" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Actuation</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Joint%20Mapping-6242AD?style=flat-square" height="27" alt="Joint Mapping" /> <img src="https://img.shields.io/badge/Motor%20Interfaces-6242AD?style=flat-square" height="27" alt="Motor Interfaces" /> <img src="https://img.shields.io/badge/Feedback%20Checks-6242AD?style=flat-square" height="27" alt="Feedback Checks" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Calibration</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Parameter%20Identification-6242AD?style=flat-square" height="27" alt="Parameter Identification" /> <img src="https://img.shields.io/badge/Gravity%20Calibration-6242AD?style=flat-square" height="27" alt="Gravity Calibration" /> <img src="https://img.shields.io/badge/Gain%20Tuning-6242AD?style=flat-square" height="27" alt="Gain Tuning" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>Control</strong></td>
 <td width="77%"><img src="https://img.shields.io/badge/Gravity%20Compensation-6242AD?style=flat-square" height="27" alt="Gravity Compensation" /> <img src="https://img.shields.io/badge/Impedance%20Control-6242AD?style=flat-square" height="27" alt="Impedance Control" /> <img src="https://img.shields.io/badge/Admittance%20Control-6242AD?style=flat-square" height="27" alt="Admittance Control" /></td>
 </tr>
 <tr>
-<td width="23%"><strong>Tasks</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Teleoperation-6242AD?style=flat-square" height="27" alt="Teleoperation" /> <img src="https://img.shields.io/badge/Hand%E2%80%93Eye%20Calibration-6242AD?style=flat-square" height="27" alt="Hand–Eye Calibration" /> <img src="https://img.shields.io/badge/Motion%20Planning-6242AD?style=flat-square" height="27" alt="Motion Planning" /></td>
-</tr>
-<tr><th colspan="2" align="left"><h3><a href="https://kaede-rei.github.io/learning-path/electrical-control">⚙️ MCU &amp; Motion Control</a></h3></th></tr>
-<tr>
-<td width="23%"><strong>Firmware</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/STM32-0B726B?style=flat-square&amp;logo=stmicroelectronics&amp;logoColor=white" height="27" alt="STM32" /> <img src="https://img.shields.io/badge/Motor%20Drivers-0B726B?style=flat-square" height="27" alt="Motor Drivers" /> <img src="https://img.shields.io/badge/HFSM-0B726B?style=flat-square" height="27" alt="HFSM" /></td>
-</tr>
-<tr>
-<td width="23%"><strong>Estimation</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/IMU-0B726B?style=flat-square" height="27" alt="IMU" /> <img src="https://img.shields.io/badge/Mahony%20Filter-0B726B?style=flat-square" height="27" alt="Mahony Filter" /> <img src="https://img.shields.io/badge/Odometry-0B726B?style=flat-square" height="27" alt="Odometry" /></td>
-</tr>
-<tr>
 <td width="23%"><strong>Motion</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/PID-0B726B?style=flat-square" height="27" alt="PID" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0B726B?style=flat-square" height="27" alt="Swerve Drive" /> <img src="https://img.shields.io/badge/Gimbal%20Stabilization-0B726B?style=flat-square" height="27" alt="Gimbal Stabilization" /></td>
-</tr>
-<tr><th colspan="2" align="left"><h3>🧩 Systems &amp; Languages</h3></th></tr>
-<tr>
-<td width="23%"><strong>Integration</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/ROS%202-345781?style=flat-square&amp;logo=ros&amp;logoColor=white" height="27" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-345781?style=flat-square" height="27" alt="Behavior Trees" /> <img src="https://img.shields.io/badge/MuJoCo-345781?style=flat-square" height="27" alt="MuJoCo" /></td>
+<td width="77%"><img src="https://img.shields.io/badge/Motion%20Planning-6242AD?style=flat-square" height="27" alt="Motion Planning" /> <img src="https://img.shields.io/badge/Trajectory%20Generation-6242AD?style=flat-square" height="27" alt="Trajectory Generation" /> <img src="https://img.shields.io/badge/Collision%20Checking-6242AD?style=flat-square" height="27" alt="Collision Checking" /></td>
 </tr>
 <tr>
-<td width="23%"><strong>Languages</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/C-345781?style=flat-square&amp;logo=c&amp;logoColor=white" height="27" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B17-345781?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" height="27" alt="C++17" /> <img src="https://img.shields.io/badge/Python-345781?style=flat-square&amp;logo=python&amp;logoColor=white" height="27" alt="Python" /></td>
-</tr>
-</table>
-
-<details>
-<summary>Tools, hardware interfaces &amp; robot learning</summary>
-
-<table width="100%">
-<tr><th colspan="2" align="left"><h3>Tools &amp; Platforms</h3></th></tr>
-<tr>
-<td width="23%"><strong>Robotics</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Pinocchio-47596F?style=flat-square" height="27" alt="Pinocchio" /> <img src="https://img.shields.io/badge/MoveIt%202-47596F?style=flat-square" height="27" alt="MoveIt 2" /> <img src="https://img.shields.io/badge/ros2__control-47596F?style=flat-square" height="27" alt="ros2_control" /></td>
+<td width="23%"><strong>Operation</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Teleoperation-6242AD?style=flat-square" height="27" alt="Teleoperation" /> <img src="https://img.shields.io/badge/Teaching%20%26%20Playback-6242AD?style=flat-square" height="27" alt="Teaching & Playback" /> <img src="https://img.shields.io/badge/Gripper%20Control-6242AD?style=flat-square" height="27" alt="Gripper Control" /></td>
 </tr>
 <tr>
-<td width="23%"><strong>Hardware</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Arm-47596F?style=flat-square&amp;logo=arm&amp;logoColor=white" height="27" alt="Arm" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-47596F?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" height="27" alt="Raspberry Pi" /></td>
+<td width="23%"><strong>Libraries</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Pinocchio-6242AD?style=flat-square" height="27" alt="Pinocchio" /> <img src="https://img.shields.io/badge/MoveIt%202-6242AD?style=flat-square" height="27" alt="MoveIt 2" /> <img src="https://img.shields.io/badge/ros2__control-6242AD?style=flat-square" height="27" alt="ros2_control" /></td>
+</tr>
+<tr><td colspan="2" align="left"><h3><a href="https://kaede-rei.github.io/learning-path/electrical-control">⚙️ MCU Firmware &amp; Embedded Control</a></h3><p>I separate device drivers, board support, and robot tasks. To debug a motion, I trace the command to the bus frame and check sensor feedback against the expected response.</p></td></tr>
+<tr>
+<td width="23%"><strong>Architecture</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Layered%20Design-0B726B?style=flat-square" height="27" alt="Layered Design" /> <img src="https://img.shields.io/badge/Device%20Abstraction-0B726B?style=flat-square" height="27" alt="Device Abstraction" /> <img src="https://img.shields.io/badge/Dependency%20Injection-0B726B?style=flat-square" height="27" alt="Dependency Injection" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Platform</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Arm-0B726B?style=flat-square&amp;logo=arm&amp;logoColor=white" height="27" alt="Arm" /> <img src="https://img.shields.io/badge/STM32-0B726B?style=flat-square&amp;logo=stmicroelectronics&amp;logoColor=white" height="27" alt="STM32" /> <img src="https://img.shields.io/badge/HAL-0B726B?style=flat-square" height="27" alt="HAL" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Drivers</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Motor%20Drivers-0B726B?style=flat-square" height="27" alt="Motor Drivers" /> <img src="https://img.shields.io/badge/IMU-0B726B?style=flat-square" height="27" alt="IMU" /> <img src="https://img.shields.io/badge/RC%20Receivers-0B726B?style=flat-square" height="27" alt="RC Receivers" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>Interfaces</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/CAN%20Bus-47596F?style=flat-square" height="27" alt="CAN Bus" /> <img src="https://img.shields.io/badge/UART-47596F?style=flat-square" height="27" alt="UART" /> <img src="https://img.shields.io/badge/SPI-47596F?style=flat-square" height="27" alt="SPI" /></td>
+<td width="77%"><img src="https://img.shields.io/badge/CAN%20Bus-0B726B?style=flat-square" height="27" alt="CAN Bus" /> <img src="https://img.shields.io/badge/UART-0B726B?style=flat-square" height="27" alt="UART" /> <img src="https://img.shields.io/badge/SPI-0B726B?style=flat-square" height="27" alt="SPI" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Timing</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Task%20Scheduling-0B726B?style=flat-square" height="27" alt="Task Scheduling" /> <img src="https://img.shields.io/badge/Interrupt%20Handling-0B726B?style=flat-square" height="27" alt="Interrupt Handling" /> <img src="https://img.shields.io/badge/Timeouts-0B726B?style=flat-square" height="27" alt="Timeouts" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Feedback</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Sensor%20Calibration-0B726B?style=flat-square" height="27" alt="Sensor Calibration" /> <img src="https://img.shields.io/badge/Attitude%20Estimation-0B726B?style=flat-square" height="27" alt="Attitude Estimation" /> <img src="https://img.shields.io/badge/Odometry-0B726B?style=flat-square" height="27" alt="Odometry" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Motion</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Closed--Loop%20Control-0B726B?style=flat-square" height="27" alt="Closed-Loop Control" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0B726B?style=flat-square" height="27" alt="Swerve Drive" /> <img src="https://img.shields.io/badge/Gimbal%20Stabilization-0B726B?style=flat-square" height="27" alt="Gimbal Stabilization" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Coordination</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/HFSM-0B726B?style=flat-square" height="27" alt="HFSM" /> <img src="https://img.shields.io/badge/Control%20Handover-0B726B?style=flat-square" height="27" alt="Control Handover" /> <img src="https://img.shields.io/badge/Fault%20Recovery-0B726B?style=flat-square" height="27" alt="Fault Recovery" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Testing</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/Hardware%20Bring--up-0B726B?style=flat-square" height="27" alt="Hardware Bring-up" /> <img src="https://img.shields.io/badge/Protocol%20Debugging-0B726B?style=flat-square" height="27" alt="Protocol Debugging" /> <img src="https://img.shields.io/badge/Host%20Tests-0B726B?style=flat-square" height="27" alt="Host Tests" /></td>
+</tr>
+<tr><td colspan="2" align="left"><h3>🧩 Integration, Vision &amp; Robot Learning</h3></td></tr>
+<tr>
+<td width="23%"><strong>Integration</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/ROS%202-345781?style=flat-square&amp;logo=ros&amp;logoColor=white" height="27" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-345781?style=flat-square" height="27" alt="Behavior Trees" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-345781?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" height="27" alt="Raspberry Pi" /></td>
+</tr>
+<tr>
+<td width="23%"><strong>Simulation</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/MuJoCo-345781?style=flat-square" height="27" alt="MuJoCo" /> <img src="https://img.shields.io/badge/ROS%202%20Actions-345781?style=flat-square" height="27" alt="ROS 2 Actions" /> <img src="https://img.shields.io/badge/Frame%20Transforms-345781?style=flat-square" height="27" alt="Frame Transforms" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>Vision</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/OpenCV-47596F?style=flat-square&amp;logo=opencv&amp;logoColor=white" height="27" alt="OpenCV" /> <img src="https://img.shields.io/badge/RGB--D-47596F?style=flat-square" height="27" alt="RGB-D" /></td>
+<td width="77%"><img src="https://img.shields.io/badge/OpenCV-345781?style=flat-square&amp;logo=opencv&amp;logoColor=white" height="27" alt="OpenCV" /> <img src="https://img.shields.io/badge/RGB--D-345781?style=flat-square" height="27" alt="RGB-D" /> <img src="https://img.shields.io/badge/Hand%E2%80%93Eye%20Calibration-345781?style=flat-square" height="27" alt="Hand–Eye Calibration" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>Learning</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/LeRobot-47596F?style=flat-square&amp;logo=huggingface&amp;logoColor=white" height="27" alt="LeRobot" /> <img src="https://img.shields.io/badge/ACT-47596F?style=flat-square" height="27" alt="ACT" /> <img src="https://img.shields.io/badge/SmolVLA-47596F?style=flat-square" height="27" alt="SmolVLA" /></td>
+<td width="77%"><img src="https://img.shields.io/badge/LeRobot-345781?style=flat-square&amp;logo=huggingface&amp;logoColor=white" height="27" alt="LeRobot" /> <img src="https://img.shields.io/badge/ACT-345781?style=flat-square" height="27" alt="ACT" /> <img src="https://img.shields.io/badge/SmolVLA-345781?style=flat-square" height="27" alt="SmolVLA" /></td>
+</tr>
+<tr><td colspan="2" align="left"><h3>🛠️ Languages &amp; Tools</h3></td></tr>
+<tr>
+<td width="23%"><strong>Languages</strong></td>
+<td width="77%"><img src="https://img.shields.io/badge/C-47596F?style=flat-square&amp;logo=c&amp;logoColor=white" height="27" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B17-47596F?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" height="27" alt="C++17" /> <img src="https://img.shields.io/badge/Python-47596F?style=flat-square&amp;logo=python&amp;logoColor=white" height="27" alt="Python" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>Environment</strong></td>
@@ -163,6 +189,14 @@ I build agricultural robots at South China Agricultural University. I work on ma
 <td width="77%"><img src="https://img.shields.io/badge/CMake-47596F?style=flat-square&amp;logo=cmake&amp;logoColor=white" height="27" alt="CMake" /> <img src="https://img.shields.io/badge/Git-47596F?style=flat-square&amp;logo=git&amp;logoColor=white" height="27" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-47596F?style=flat-square&amp;logo=github&amp;logoColor=white" height="27" alt="GitHub" /></td>
 </tr>
 </table>
+
+<details>
+<summary>UI development and AI-assisted work</summary>
+
+<p><strong>Previously used for UI development</strong></p>
+<p><img src="https://img.shields.io/badge/Qt-47596F?style=flat-square&amp;logo=qt&amp;logoColor=white" height="27" alt="Qt" /></p>
+<p><strong>Technologies used in AI-generated UI code</strong></p>
+<p><img src="https://img.shields.io/badge/TypeScript-47596F?style=flat-square&amp;logo=typescript&amp;logoColor=white" height="27" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-47596F?style=flat-square&amp;logo=react&amp;logoColor=white" height="27" alt="React" /> <img src="https://img.shields.io/badge/Electron-47596F?style=flat-square&amp;logo=electron&amp;logoColor=white" height="27" alt="Electron" /></p>
 
 </details>
 

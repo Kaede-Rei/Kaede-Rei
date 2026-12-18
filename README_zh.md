@@ -91,31 +91,55 @@
 
 ## 🧰 技术栈
 
-<p>
-  <img src="https://img.shields.io/badge/C-555555?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++17" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&amp;logo=ros&amp;logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/MoveIt%202-7C3AED?style=flat-square" alt="MoveIt 2" />
-  <img src="https://img.shields.io/badge/ros2__control-2563EB?style=flat-square" alt="ros2_control" />
-  <img src="https://img.shields.io/badge/MuJoCo-0D9488?style=flat-square" alt="MuJoCo" />
-  <img src="https://img.shields.io/badge/Pinocchio-059669?style=flat-square" alt="Pinocchio" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/LeRobot-B45309?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="LeRobot" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&amp;logo=stmicroelectronics&amp;logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/CAN%20Bus-0D9488?style=flat-square" alt="CAN Bus" />
-  <img src="https://img.shields.io/badge/Linux-334155?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&amp;logo=cmake&amp;logoColor=white" alt="CMake" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+<p align="center"><strong>编程语言与桌面开发</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-425675?style=for-the-badge&amp;logo=c&amp;logoColor=white" height="30" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B17-075BA4?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="30" alt="C++17" />
+  <img src="https://img.shields.io/badge/TypeScript-2563BE?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" height="30" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-326BA2?style=for-the-badge&amp;logo=python&amp;logoColor=white" height="30" alt="Python" />
+  <img src="https://img.shields.io/badge/React-125E84?style=for-the-badge&amp;logo=react&amp;logoColor=white" height="30" alt="React" />
+  <img src="https://img.shields.io/badge/Electron-204B68?style=for-the-badge&amp;logo=electron&amp;logoColor=white" height="30" alt="Electron" />
 </p>
 
-- **🦾 机械臂** · 运动学与刚体动力学、重力补偿、阻抗与导纳控制、动力学辨识、手眼标定与遥操作
-- **⚙️ 嵌入式控制** · 电机与 IMU 驱动、CAN / UART / SPI、姿态估计、舵轮运动学、实时调度与控制权切换
-- **🧩 系统集成** · MCU 与主机通信、ROS 2 接口、坐标变换、物理仿真、层级状态机与行为树
+<p align="center"><strong>机器人与仿真</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/ROS%202-312E81?style=for-the-badge&amp;logo=ros&amp;logoColor=white" height="30" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/MoveIt%202-5037AA?style=for-the-badge" height="30" alt="MoveIt 2" />
+  <img src="https://img.shields.io/badge/Pinocchio-6835B4?style=for-the-badge" height="30" alt="Pinocchio" />
+  <img src="https://img.shields.io/badge/ros2__control-6341C3?style=for-the-badge" height="30" alt="ros2_control" />
+  <img src="https://img.shields.io/badge/Nav2-7242CA?style=for-the-badge" height="30" alt="Nav2" />
+  <img src="https://img.shields.io/badge/MuJoCo-513195?style=for-the-badge" height="30" alt="MuJoCo" />
+</p>
+
+<p align="center"><strong>嵌入式系统</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STM32-04385E?style=for-the-badge&amp;logo=stmicroelectronics&amp;logoColor=white" height="30" alt="STM32" />
+  <img src="https://img.shields.io/badge/Arm-0E6378?style=for-the-badge&amp;logo=arm&amp;logoColor=white" height="30" alt="Arm" />
+  <img src="https://img.shields.io/badge/CAN%20Bus-0B766E?style=for-the-badge" height="30" alt="CAN Bus" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-076A73?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=white" height="30" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/UART-0D6C63?style=for-the-badge" height="30" alt="UART" />
+  <img src="https://img.shields.io/badge/SPI-115E59?style=for-the-badge" height="30" alt="SPI" />
+</p>
+
+<p align="center"><strong>视觉与机器人学习</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenCV-5145AD?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" height="30" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/RGB--D-5242A3?style=for-the-badge" height="30" alt="RGB-D" />
+  <img src="https://img.shields.io/badge/Hand%E2%80%93Eye-463B96?style=for-the-badge" height="30" alt="Hand–Eye" />
+  <img src="https://img.shields.io/badge/LeRobot-7841AA?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" height="30" alt="LeRobot" />
+  <img src="https://img.shields.io/badge/ACT-713295?style=for-the-badge" height="30" alt="ACT" />
+  <img src="https://img.shields.io/badge/SmolVLA-603284?style=for-the-badge" height="30" alt="SmolVLA" />
+</p>
+
+<p align="center"><strong>开发环境与工具</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-253550?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="30" alt="Linux" />
+  <img src="https://img.shields.io/badge/Ubuntu-334566?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white" height="30" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Bash-395272?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" height="30" alt="Bash" />
+  <img src="https://img.shields.io/badge/CMake-27557D?style=for-the-badge&amp;logo=cmake&amp;logoColor=white" height="30" alt="CMake" />
+  <img src="https://img.shields.io/badge/Git-2F4965?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="30" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="30" alt="GitHub" />
+</p>
 
 ## 🌱 AgroTech-SCAU
 

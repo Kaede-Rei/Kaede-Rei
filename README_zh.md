@@ -202,9 +202,7 @@
 
 ## 🌱 AgroTech-SCAU
 
-作为[协会](https://github.com/AgroTech-SCAU)主要负责人之一，我参与项目开发和整机联调，也和各项目负责人一起确定模块接口、测试方法与交付内容
-
-在[手持扫描仪项目](https://github.com/AgroTech-SCAU/Handheld-scanner/pull/8)中，我把硬件同步和基础平台搭建列为当前目标，单独列出可以并行验证的建图工作。我也维护协会的[公开项目导航](https://github.com/AgroTech-SCAU/.github/pull/2)，整理工程文档与学习资料
+作为 [AgroTech 智能机械协会](https://github.com/AgroTech-SCAU) 会长层成员，我主要统筹项目、协调各组协作。个人开发集中在机械臂控制和 MCU 固件
 
 <details>
 <summary>🗃️ 历史项目与学习探索</summary>

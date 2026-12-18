@@ -202,9 +202,7 @@ I build agricultural robots at South China Agricultural University. I work on ma
 
 ## 🌱 AgroTech-SCAU
 
-As one of [AgroTech’s leads](https://github.com/AgroTech-SCAU), I write code and test robots with the team. I also work with project leads to define module interfaces, test methods, and deliverables.
-
-For the [handheld scanner](https://github.com/AgroTech-SCAU/Handheld-scanner/pull/8), I documented how to verify hardware synchronization and which mapping tests could run in parallel with the hardware build. I also maintain our [public project index](https://github.com/AgroTech-SCAU/.github/pull/2) and write engineering guides and learning materials.
+As part of the [AgroTech-SCAU](https://github.com/AgroTech-SCAU) leadership team, I coordinate projects and help teams work together. My own development work focuses on robot arm control and MCU firmware.
 
 <details>
 <summary>🗃️ Earlier Work & Learning</summary>

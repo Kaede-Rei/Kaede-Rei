@@ -21,17 +21,11 @@ I work on agricultural robots at South China Agricultural University. My main fo
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
 <p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
-<p>My C++17 library handles arm dynamics, gravity compensation, and impedance and admittance control. SerialArm Studio helps me check joint mappings, identify model parameters, and tune gains.</p>
+<p>I built a C++17 control library for serial arms with Pinocchio. It supports gravity compensation, impedance control, and admittance control. In SerialArm Studio, I check joint mappings, identify dynamics parameters, and tune gains. On our tea-picking robot, I used the library to compensate for gravity on the HX-10HM leader arms while teleoperating RM65-B followers.</p>
 <p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core/blob/main/README_en.md#quick-start">Getting started</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux packages</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
-<p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>I develop the task runtime in ATIL Robot Studio. It dispatches ROS 2 tasks, sequences actions with behavior trees, and tracks execution with hierarchical state machines. When a task is canceled, the runtime checks for stop acknowledgments.</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">Studio guide</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux packages</a></sub></p>
 </td>
 </tr>
 <tr>
@@ -48,25 +42,35 @@ I work on agricultural robots at South China Agricultural University. My main fo
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">Attitude</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">Control loop</a></sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL">🦾 Dual-DM-Arm-LeRobot</a></h3>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/LeRobot-7C3AED?style=flat-square" alt="LeRobot" /></p>
+<p>I connected Dynamixel leaders and DaMiao followers to LeRobot for single-arm and bimanual teleoperation. I recorded demonstrations, wrote trajectory smoothing and interpolation tools, and ran training and inference with ACT and SmolVLA.</p>
+<p><sub><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/lerobot_robot_multi_robots">Hardware integration</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/scripts">Scripts</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Shared MCU SDK</a></h3>
+<p><img src="https://img.shields.io/badge/C-00599C?style=flat-square" alt="C" /> <img src="https://img.shields.io/badge/Firmware%20Architecture-0D9488?style=flat-square" alt="Firmware Architecture" /></p>
+<p>I separated board I/O, device protocols, and application state machines when extracting drivers from robot firmware. DaMiao and DJI motors share a control interface. Each driver handles its own message format. Integration with Longinus is still in progress.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus</a></sub></p>
+</td>
+</tr>
 </table>
 
-## 🔬 Recent Experiments & Shared Software
+## 🔬 System Integration & Simulation
 
 <table width="100%">
 <tr>
-<th width="50%">Simulation · In progress</th>
-<th width="50%">Shared MCU software</th>
-</tr>
-<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></strong></p>
+<p>I develop the task runtime in ATIL Robot Studio. It dispatches ROS 2 tasks, sequences actions with behavior trees, and tracks execution with hierarchical state machines. When a task is canceled, the runtime checks for stop acknowledgments.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">Studio guide</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux packages</a></sub></p>
+</td>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
 <p>I lead our plant inspection project. Our team integrated AgroTech’s existing navigation system with the arm and wrist camera in ROS 2 and MuJoCo. We captured six views at two stops in ATIL and tested for missing photos. Separately, I used SerialArm-Core to simulate the wrist yielding on contact and realigning.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">Test results</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">Compliance</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></strong></p>
-<p>I maintain shared motor, RC receiver, and IMU drivers. Each robot keeps its own board support and control logic. In Longinus, I started adapting parts of the Atlas chassis code to this SDK. Integration is still incomplete.</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus</a></sub></p>
 </td>
 </tr>
 </table>
@@ -79,7 +83,6 @@ I work on agricultural robots at South China Agricultural University. My main fo
 | 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | **Picking control lead** · Tested picking trajectories and gripper contact, and contributed to the [simulated target interface](https://github.com/AgroTech-SCAU/Tomato-Perception/commit/704e880). |
 | 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | **Teleoperation contributor** · Implemented HX-10HM and RM65-B teleoperation, including joint mapping, startup checks, and leader arm feedback. |
 | ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | **Chassis contributor** · Implemented steering motor homing at startup and corrected angle selection near steering limits. |
-| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | **Personal experiments** · Bimanual teleoperation, demonstration collection, LeRobot integration, and policy deployment. |
 
 <details>
 <summary>🛠️ Supporting tools and device interfaces</summary>

@@ -21,17 +21,11 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
 <p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
-<p>我为串联机械臂开发的 C++17 控制内核，提供刚体动力学、重力补偿、阻抗与导纳控制。在 SerialArm Studio 中可以核对关节映射、辨识动力学参数并整定增益</p>
+<p>我用 C++17 和 Pinocchio 开发串联机械臂控制内核，实现重力补偿、阻抗与导纳控制。在 SerialArm Studio 中，我先核对关节映射、辨识动力学参数，再整定控制增益。这套内核也用在茶叶采摘双臂上，为 HX-10HM 主臂提供重力补偿，配合 RM65-B 从臂做遥操作</p>
 <p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core#快速开始">接入指南</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux 下载</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></h3>
-<p><img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-2563EB?style=flat-square" alt="Behavior Trees" /></p>
-<p>我开发 ATIL Robot Studio 的任务运行模块，接入 ROS 2 子系统，用行为树编排动作、用层级状态机管理运行状态。任务取消后，运行模块还会核对设备的停止回执</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux 下载</a></sub></p>
 </td>
 </tr>
 <tr>
@@ -48,25 +42,35 @@
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">姿态估计</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">三轴控制</a></sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL">🦾 Dual-DM-Arm-LeRobot</a></h3>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/LeRobot-7C3AED?style=flat-square" alt="LeRobot" /></p>
+<p>我把 Dynamixel 主臂和达妙从臂接入 LeRobot，采集单臂和双臂示教数据。录制后，我用脚本平滑轨迹、插值处理数据，再训练和运行 ACT 与 SmolVLA 策略</p>
+<p><sub><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/lerobot_robot_multi_robots">硬件适配</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/scripts">实验脚本</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Shared MCU SDK</a></h3>
+<p><img src="https://img.shields.io/badge/C-00599C?style=flat-square" alt="C" /> <img src="https://img.shields.io/badge/Firmware%20Architecture-0D9488?style=flat-square" alt="Firmware Architecture" /></p>
+<p>从整车项目里提取公共驱动时，我把板级 I/O、设备协议和应用状态机分开。达妙和大疆电机使用同一套控制接口，驱动层处理各自的报文格式。Longinus 正在尝试接入这套接口，整车验证尚未完成</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">架构说明</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus 接入计划</a></sub></p>
+</td>
+</tr>
 </table>
 
-## 🔬 近期探索与公共模块
+## 🔬 系统集成与巡检仿真
 
 <table width="100%">
 <tr>
-<th width="50%">巡检仿真 · 持续开发中</th>
-<th width="50%">公共基础设施 · MCU</th>
-</tr>
-<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 AT-System-Integration</a></strong></p>
+<p>我开发 ATIL Robot Studio 的任务运行模块，接入 ROS 2 子系统，用行为树编排动作、用层级状态机管理运行状态。任务取消后，运行模块还会核对设备的停止回执</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/AT-System-Integration/blob/main/docs/interactive-guide.md">使用指南</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/AT-System-Integration/releases/latest">Linux 下载</a></sub></p>
+</td>
 <td width="50%" valign="top">
 <p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
 <p>我负责花草巡检项目，和团队在 ROS 2 与 MuJoCo 中联调协会已有的导航系统、机械臂和腕部相机。我们用 ATIL 完成两站六视角拍摄并验证缺拍检测。在另一组仿真中，我用 SerialArm-Core 测试腕部触柱后的柔顺退让与回正</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">仿真记录</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">柔顺控制</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></strong></p>
-<p>我把电机、遥控器和 IMU 驱动整理成协会共用的模块，各项目负责板级适配、机械安装参数和控制逻辑。在 Longinus 中，我尝试让 Atlas 的部分底盘代码接入公共 SDK，这项改进尚未完成</p>
-<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">架构说明</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus 接入计划</a></sub></p>
 </td>
 </tr>
 </table>
@@ -79,7 +83,6 @@
 | 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | **采摘控制负责人** · 调试连续采摘轨迹与夹爪动作，协作开发[仿真目标接口](https://github.com/AgroTech-SCAU/Tomato-Perception/commit/704e880) |
 | 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | **遥操作模块开发** · 开发 HX-10HM 与 RM65-B 双臂遥操作，处理关节映射、启动条件和主臂反馈 |
 | ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | **底盘电控协作** · 实现转向电机冷启动归零，修正舵角选择逻辑，减少边界附近的错误反向 |
-| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | **个人实验** · 双臂遥操作、示范采集、LeRobot 硬件适配与模仿学习策略部署 |
 
 <details>
 <summary>🛠️ 辅助工具与设备接口</summary>

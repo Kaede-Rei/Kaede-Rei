@@ -50,21 +50,6 @@ I build agricultural robots at South China Agricultural University. I work on ma
 </tr>
 </table>
 
-## 🖥️ Tools in Action
-
-<table width="100%">
-<tr><th width="50%"><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm Studio</a></th><th width="50%"><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 ATIL Robot Studio</a></th></tr>
-<tr><td><a href="assets/serialarm-studio-dynamics.png"><img src="assets/serialarm-studio-dynamics.png" alt="Dynamics calibration and validation" width="100%" /></a></td><td><a href="assets/atil-robot-studio-orchestration.png"><img src="assets/atil-robot-studio-orchestration.png" alt="Visual task orchestration" width="100%" /></a></td></tr>
-<tr><td align="center"><sub>Dynamics calibration and validation</sub></td><td align="center"><sub>Visual task orchestration</sub></td></tr>
-</table>
-
-<details>
-<summary>📐 Hand–Eye Calibration Workbench</summary>
-
-<p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="Hand–eye calibration with camera and robot inputs" width="100%" /></a></p>
-
-</details>
-
 ## 🔬 Recent Experiments & Shared Software
 
 <table width="100%">

@@ -50,21 +50,6 @@
 </tr>
 </table>
 
-## 🖥️ 工具与界面
-
-<table width="100%">
-<tr><th width="50%"><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm Studio</a></th><th width="50%"><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 ATIL Robot Studio</a></th></tr>
-<tr><td><a href="assets/serialarm-studio-dynamics.png"><img src="assets/serialarm-studio-dynamics.png" alt="动力学标定与验证" width="100%" /></a></td><td><a href="assets/atil-robot-studio-orchestration.png"><img src="assets/atil-robot-studio-orchestration.png" alt="状态与任务编排" width="100%" /></a></td></tr>
-<tr><td align="center"><sub>动力学标定与验证</sub></td><td align="center"><sub>状态与任务编排</sub></td></tr>
-</table>
-
-<details>
-<summary>📐 手眼标定工作台</summary>
-
-<p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="手眼标定工作台的相机与机器人数据接入" width="100%" /></a></p>
-
-</details>
-
 ## 🔬 近期探索与公共模块
 
 <table width="100%">

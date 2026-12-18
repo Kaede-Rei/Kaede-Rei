@@ -52,30 +52,57 @@ I build agricultural robots at South China Agricultural University. I work on ma
 
 ## 🖥️ Tools in Action
 
-<table>
+<table width="100%">
 <tr><th width="50%"><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm Studio</a></th><th width="50%"><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 ATIL Robot Studio</a></th></tr>
-<tr><td><a href="assets/serialarm-studio-dynamics.png"><img src="assets/serialarm-studio-dynamics.png" alt="Calibration and validation workbench for the dynamics core" width="100%" /></a></td><td><a href="assets/atil-robot-studio-orchestration.png"><img src="assets/atil-robot-studio-orchestration.png" alt="AT-System-Integration · Visual state and task orchestration" width="100%" /></a></td></tr>
-<tr><td align="center"><sub>Calibration and validation workbench for the dynamics core</sub></td><td align="center"><sub>AT-System-Integration · Visual state and task orchestration</sub></td></tr>
+<tr><td><a href="assets/serialarm-studio-dynamics.png"><img src="assets/serialarm-studio-dynamics.png" alt="Dynamics calibration and validation" width="100%" /></a></td><td><a href="assets/atil-robot-studio-orchestration.png"><img src="assets/atil-robot-studio-orchestration.png" alt="Visual task orchestration" width="100%" /></a></td></tr>
+<tr><td align="center"><sub>Dynamics calibration and validation</sub></td><td align="center"><sub>Visual task orchestration</sub></td></tr>
 </table>
 
 <details>
-<summary>📐 Handeye Calibration Workbench</summary>
+<summary>📐 Hand–Eye Calibration Workbench</summary>
 
 <p align="center"><a href="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png"><img src="https://raw.githubusercontent.com/AgroTech-SCAU/Handeye-Calibration-App/main/docs/images/launcher-connect.png" alt="Handeye Calibration — camera and robot data inputs" width="100%" /></a></p>
 
 </details>
 
-## 🗺️ Project Map
+## 🔬 Recent Experiments & Shared Software
 
-Other representative projects where I lead development or contribute as a primary code author.
+<table width="100%">
+<tr>
+<th width="50%">Inspection simulation · In progress</th>
+<th width="50%">Shared infrastructure · MCU</th>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
+<p>I lead our plant inspection project in ROS 2 and MuJoCo. We used ATIL to capture six views across two stops and tested how the system detects missing photos. In a separate simulation, I used SerialArm-Core to let the wrist yield on contact with a column and realign for the shot.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">Simulation results</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">Compliant control</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></strong></p>
+<p>I maintain shared motor, RC receiver, and IMU drivers for AgroTech. Each robot project provides its own board support, mounting parameters, and control logic. In Longinus, I started adapting parts of the Atlas chassis code to use the SDK. That integration is still incomplete.</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus integration</a></sub></p>
+</td>
+</tr>
+</table>
+
+## 🗺️ Project Map
 
 | Project | Focus & Main Contributions |
 | --- | --- |
-| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | Visual hand–eye calibration: camera/robot inputs, synchronized sampling, solver diagnostics, and independent geometric validation |
-| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | Tomato-picking application built on SerialArm-Core: MoveIt 2 motion capabilities, end-effector control, RGB-D / Planning Scene integration, and picking tasks |
-| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | Dual-arm teleoperation, demonstration collection and processing, LeRobot hardware integration, imitation learning, and policy deployment experiments |
-| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | HX-10HM / RM65-B leader–follower systems: joint mapping, homing, gravity-compensation integration, and single-/dual-arm teleoperation |
-| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | STM32H723 chassis control: four-wheel steering kinematics, motor communication, remote-control inputs, scheduling, and fault handling |
+| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | Synchronized camera and arm sampling, solver diagnostics, and independent validation of hand–eye calibration |
+| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | MoveIt 2 planning, RGB-D scene integration, and simulated gripper contact along continuous picking trajectories |
+| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | Bimanual teleoperation, demonstration collection, LeRobot integration, and policy deployment experiments |
+| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | HX-10HM and RM65-B teleoperation with joint mapping, homing, and gravity compensation |
+| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | Four-wheel steering on STM32H723, including steering angle selection to reduce unwanted reversals near joint limits |
+
+<details>
+<summary>🛠️ Supporting tools and device interfaces</summary>
+
+- [URDF to DH Studio](https://github.com/Kaede-Rei/URDF-to-DH) · Check kinematic models and export C99 forward kinematics
+- [Three-Fingers Soft Gripper SDK](https://github.com/Kaede-Rei/Three-Fingers-Soft-Gripper-SDK) · Linux and MCU control interfaces, homing, and working position tuning
+
+</details>
 
 ## 🧰 Technical Stacks
 

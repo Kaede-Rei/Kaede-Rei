@@ -52,10 +52,10 @@
 
 ## 🖥️ 工具与界面
 
-<table>
+<table width="100%">
 <tr><th width="50%"><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm Studio</a></th><th width="50%"><a href="https://github.com/AgroTech-SCAU/AT-System-Integration">🧩 ATIL Robot Studio</a></th></tr>
-<tr><td><a href="assets/serialarm-studio-dynamics.png"><img src="assets/serialarm-studio-dynamics.png" alt="动力学内核的标定与验证工作台" width="100%" /></a></td><td><a href="assets/atil-robot-studio-orchestration.png"><img src="assets/atil-robot-studio-orchestration.png" alt="AT-System-Integration · 可视化状态与任务编排" width="100%" /></a></td></tr>
-<tr><td align="center"><sub>动力学内核的标定与验证工作台</sub></td><td align="center"><sub>AT-System-Integration · 可视化状态与任务编排</sub></td></tr>
+<tr><td><a href="assets/serialarm-studio-dynamics.png"><img src="assets/serialarm-studio-dynamics.png" alt="动力学标定与验证" width="100%" /></a></td><td><a href="assets/atil-robot-studio-orchestration.png"><img src="assets/atil-robot-studio-orchestration.png" alt="状态与任务编排" width="100%" /></a></td></tr>
+<tr><td align="center"><sub>动力学标定与验证</sub></td><td align="center"><sub>状态与任务编排</sub></td></tr>
 </table>
 
 <details>
@@ -65,17 +65,44 @@
 
 </details>
 
-## 🗺️ 项目地图
+## 🔬 近期探索与公共模块
 
-其他由我主导开发或承担主要代码贡献的代表项目
+<table width="100%">
+<tr>
+<th width="50%">巡检仿真 · 持续开发中</th>
+<th width="50%">公共基础设施 · MCU</th>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/AgroTech-SCAU/Inspection-Robot">🌿 Inspection-Robot</a></strong></p>
+<p>我负责协会的花草巡检项目，目前在 ROS 2 和 MuJoCo 中联调移动底盘、机械臂与腕部相机。我们用 ATIL 完成了两站六视角拍摄，并测试了缺拍检测。在另一组仿真中，我接入 SerialArm-Core，让腕部碰到立柱后让开，越过柱边再回正拍照</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Inspection-Robot/blob/main/docs/report.md">仿真记录</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Inspection-Robot/pull/3">柔顺控制</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Embedded Control SDK</a></strong></p>
+<p>我把电机、遥控器和 IMU 驱动整理成协会项目共用的模块。各项目负责板级适配、机械安装参数和控制逻辑。在 Longinus 中，我尝试让 Atlas 的部分底盘代码接入公共 SDK，这项改进尚未完成</p>
+<p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">架构说明</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus 接入计划</a></sub></p>
+</td>
+</tr>
+</table>
+
+## 🗺️ 项目地图
 
 | 项目 | 方向与主要工作 |
 | --- | --- |
-| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | 可视化手眼标定；相机与机器人数据接入、同步采样、求解诊断与独立几何验证 |
-| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | 基于 SerialArm-Core 的番茄采摘应用；MoveIt 2 运动能力、末端执行器、RGB-D / Planning Scene 与采摘任务 |
-| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | 双臂遥操作、示范数据采集与处理、LeRobot 硬件适配，以及模仿学习训练与策略部署实验 |
-| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | HX-10HM 与 RM65-B 主从系统；关节映射、归零、重力补偿接入与单 / 双臂遥操作 |
-| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | STM32H723 底盘电控；四舵轮运动学、电机通信、遥控输入、控制调度与故障处理 |
+| 📐 [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) | 同步采集相机与机械臂数据，诊断求解结果并独立验证手眼外参 |
+| 🍅 [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) | 在 MoveIt 2 和 MuJoCo 中调试连续采摘轨迹与夹爪接触，接入 RGB-D 数据和规划场景 |
+| 🧠 [Dual-DM-Arm-LeRobot](https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot) | 双臂遥操作、示范采集、LeRobot 硬件适配与模仿学习策略部署实验 |
+| 🍃 [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) | HX-10HM 与 RM65-B 主从遥操作，包含关节映射、归零和重力补偿 |
+| ⚙️ [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) | STM32H723 四舵轮底盘控制，改进舵角选择逻辑，减少边界附近的错误反向 |
+
+<details>
+<summary>🛠️ 辅助工具与设备接口</summary>
+
+- [URDF to DH Studio](https://github.com/Kaede-Rei/URDF-to-DH) · 检查机械臂运动学模型，导出 C99 正运动学代码
+- [三指柔性夹爪 SDK](https://github.com/Kaede-Rei/Three-Fingers-Soft-Gripper-SDK) · Linux 与 MCU 控制接口、回零和工作位整定
+
+</details>
 
 ## 🧰 技术栈
 

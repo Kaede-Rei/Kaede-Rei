@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="30" viewBox="0 0 85 30" role="img" aria-label="CMake">
+ <title>CMake</title>
+ <style>
+  rect{fill:#edf5ff;stroke:#bdd9fc} g{color:#2374dd} text{fill:#174d91}
+  @media (prefers-color-scheme:dark){rect{fill:#142b47;stroke:#315683} g{color:#73b5ff} text{fill:#bcdcff}}
+ </style>
+ <rect x=".5" y=".5" width="84" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <!-- Simple Icons v16.41.0 https://github.com/simple-icons/simple-icons/blob/16.41.0/icons/cmake.svg -->
+  <path fill="currentColor" d="M11.769.066L.067 23.206l12.76-10.843zM23.207 23.934L7.471 17.587 0 23.934zM24 23.736L12.298.463l1.719 19.24zM12.893 12.959l-5.025 4.298 5.62 2.248z"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="42" lengthAdjust="spacingAndGlyphs">CMake</text>
+</svg>

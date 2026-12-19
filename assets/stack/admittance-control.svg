@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="30" viewBox="0 0 164 30" role="img" aria-label="Admittance Control">
+ <title>Admittance Control</title>
+ <style>
+  rect{fill:#f3efff;stroke:#d6cafa} g{color:#7951d5} text{fill:#5834a4}
+  @media (prefers-color-scheme:dark){rect{fill:#282044;stroke:#554387} g{color:#b89aff} text{fill:#ded0ff}}
+ </style>
+ <rect x=".5" y=".5" width="163" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 12h6m-3-3 3 3-3 3M11 5v14m0-7h5M16 7v10h6M16 7h6M19 12h3"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="121" lengthAdjust="spacingAndGlyphs">Admittance Control</text>
+</svg>

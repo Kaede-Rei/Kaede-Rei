@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="177" height="30" viewBox="0 0 177 30" role="img" aria-label="Dependency Injection">
+ <title>Dependency Injection</title>
+ <style>
+  rect{fill:#e5f7fd;stroke:#a6dfef} g{color:#0488b1} text{fill:#06607e}
+  @media (prefers-color-scheme:dark){rect{fill:#102f3c;stroke:#245971} g{color:#50c9ed} text{fill:#9de5fe}}
+ </style>
+ <rect x=".5" y=".5" width="176" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M3 3h7v7H3zM14 14h7v7h-7zM14 6h4v5m-3-3 3 3 3-3M10 18H6v-5m-3 3 3-3 3 3"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="134" lengthAdjust="spacingAndGlyphs">Dependency Injection</text>
+</svg>

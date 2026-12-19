@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="30" viewBox="0 0 128 30" role="img" aria-label="Teleoperation">
+ <title>Teleoperation</title>
+ <style>
+  rect{fill:#e5f7fd;stroke:#a6dfef} g{color:#0488b1} text{fill:#06607e}
+  @media (prefers-color-scheme:dark){rect{fill:#102f3c;stroke:#245971} g{color:#50c9ed} text{fill:#9de5fe}}
+ </style>
+ <rect x=".5" y=".5" width="127" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M8 6h8q4 0 5 6l1 6q-1 4-5 0l-2-2H9l-2 2q-4 4-5 0l1-6q1-6 5-6zM6 11h4m-2-2v4m7-1h.1m2.9-2h.1"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="85" lengthAdjust="spacingAndGlyphs">Teleoperation</text>
+</svg>

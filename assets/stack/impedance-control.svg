@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="30" viewBox="0 0 161 30" role="img" aria-label="Impedance Control">
+ <title>Impedance Control</title>
+ <style>
+  rect{fill:#f3efff;stroke:#d6cafa} g{color:#7951d5} text{fill:#5834a4}
+  @media (prefers-color-scheme:dark){rect{fill:#282044;stroke:#554387} g{color:#b89aff} text{fill:#ded0ff}}
+ </style>
+ <rect x=".5" y=".5" width="160" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 6v12m20-12v12M2 12h4l2-6 4 12 4-12 2 6h4"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="118" lengthAdjust="spacingAndGlyphs">Impedance Control</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="30" viewBox="0 0 122 30" role="img" aria-label="ros2_control">
+ <title>ros2_control</title>
+ <style>
+  rect{fill:#e4f9f3;stroke:#a3e5d6} g{color:#008a75} text{fill:#046456}
+  @media (prefers-color-scheme:dark){rect{fill:#0e322e;stroke:#26645b} g{color:#4ddbb8} text{fill:#99f0d8}}
+ </style>
+ <rect x=".5" y=".5" width="121" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M3 7h4m5 0h9M3 17h9m5 0h4M6.5 7a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M12.5 17a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="79" lengthAdjust="spacingAndGlyphs">ros2_control</text>
+</svg>

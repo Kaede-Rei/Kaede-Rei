@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="30" viewBox="0 0 128 30" role="img" aria-label="Motor Drivers">
+ <title>Motor Drivers</title>
+ <style>
+  rect{fill:#fff4e3;stroke:#f5d29c} g{color:#c36406} text{fill:#904507}
+  @media (prefers-color-scheme:dark){rect{fill:#392818;stroke:#78502c} g{color:#ffaf50} text{fill:#ffda9b}}
+ </style>
+ <rect x=".5" y=".5" width="127" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M4 12a8 8 0 1 0 16 0a8 8 0 1 0 -16 0M2 12h2m16 0h2M8 15V9l4 4 4-4v6"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="85" lengthAdjust="spacingAndGlyphs">Motor Drivers</text>
+</svg>

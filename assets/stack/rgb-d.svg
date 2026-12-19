@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="30" viewBox="0 0 86 30" role="img" aria-label="RGB-D">
+ <title>RGB-D</title>
+ <style>
+  rect{fill:#e5f7fd;stroke:#a6dfef} g{color:#0488b1} text{fill:#06607e}
+  @media (prefers-color-scheme:dark){rect{fill:#102f3c;stroke:#245971} g{color:#50c9ed} text{fill:#9de5fe}}
+ </style>
+ <rect x=".5" y=".5" width="85" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 7h20v13H2zM7 7l2-3h6l2 3M17 10h1M7.5 13a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="43" lengthAdjust="spacingAndGlyphs">RGB-D</text>
+</svg>

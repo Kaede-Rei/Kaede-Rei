@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="30" viewBox="0 0 136 30" role="img" aria-label="Fault Recovery">
+ <title>Fault Recovery</title>
+ <style>
+  rect{fill:#ffedf2;stroke:#f8c3d2} g{color:#d33e6a} text{fill:#a12652}
+  @media (prefers-color-scheme:dark){rect{fill:#3d1e30;stroke:#783651} g{color:#ff80a5} text{fill:#ffbad0}}
+ </style>
+ <rect x=".5" y=".5" width="135" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5zM8 12l3 3 5-6"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="93" lengthAdjust="spacingAndGlyphs">Fault Recovery</text>
+</svg>

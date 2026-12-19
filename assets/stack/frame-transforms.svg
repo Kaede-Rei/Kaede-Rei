@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="30" viewBox="0 0 157 30" role="img" aria-label="Frame Transforms">
+ <title>Frame Transforms</title>
+ <style>
+  rect{fill:#e5f7fd;stroke:#a6dfef} g{color:#0488b1} text{fill:#06607e}
+  @media (prefers-color-scheme:dark){rect{fill:#102f3c;stroke:#245971} g{color:#50c9ed} text{fill:#9de5fe}}
+ </style>
+ <rect x=".5" y=".5" width="156" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M5 3v16h16M5 19 18 6M2 6l3-3 3 3M18 16l3 3-3 3M13 6h5v5"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="114" lengthAdjust="spacingAndGlyphs">Frame Transforms</text>
+</svg>

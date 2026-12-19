@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="30" viewBox="0 0 160 30" role="img" aria-label="Hardware Bring-up">
+ <title>Hardware Bring-up</title>
+ <style>
+  rect{fill:#fff4e3;stroke:#f5d29c} g{color:#c36406} text{fill:#904507}
+  @media (prefers-color-scheme:dark){rect{fill:#392818;stroke:#78502c} g{color:#ffaf50} text{fill:#ffda9b}}
+ </style>
+ <rect x=".5" y=".5" width="159" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M12 2v9M6 5a9 9 0 1 0 12 0"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="117" lengthAdjust="spacingAndGlyphs">Hardware Bring-up</text>
+</svg>

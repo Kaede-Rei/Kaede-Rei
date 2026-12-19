@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="30" viewBox="0 0 153 30" role="img" aria-label="Control Handover">
+ <title>Control Handover</title>
+ <style>
+  rect{fill:#e5f7fd;stroke:#a6dfef} g{color:#0488b1} text{fill:#06607e}
+  @media (prefers-color-scheme:dark){rect{fill:#102f3c;stroke:#245971} g{color:#50c9ed} text{fill:#9de5fe}}
+ </style>
+ <rect x=".5" y=".5" width="152" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M3 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M17 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M7 6h14l-4-4m4 4-4 4M17 18H3l4-4m-4 4 4 4"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="110" lengthAdjust="spacingAndGlyphs">Control Handover</text>
+</svg>

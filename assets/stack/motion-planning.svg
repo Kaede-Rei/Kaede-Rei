@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="30" viewBox="0 0 144 30" role="img" aria-label="Motion Planning">
+ <title>Motion Planning</title>
+ <style>
+  rect{fill:#edf5ff;stroke:#bdd9fc} g{color:#2374dd} text{fill:#174d91}
+  @media (prefers-color-scheme:dark){rect{fill:#142b47;stroke:#315683} g{color:#73b5ff} text{fill:#bcdcff}}
+ </style>
+ <rect x=".5" y=".5" width="143" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M3 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M17 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M7 18h9a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h9"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="101" lengthAdjust="spacingAndGlyphs">Motion Planning</text>
+</svg>

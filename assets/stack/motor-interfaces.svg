@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="30" viewBox="0 0 144 30" role="img" aria-label="Motor Interfaces">
+ <title>Motor Interfaces</title>
+ <style>
+  rect{fill:#fff4e3;stroke:#f5d29c} g{color:#c36406} text{fill:#904507}
+  @media (prefers-color-scheme:dark){rect{fill:#392818;stroke:#78502c} g{color:#ffaf50} text{fill:#ffda9b}}
+ </style>
+ <rect x=".5" y=".5" width="143" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M7 3v5m10-5v5M4 8h16v3a8 8 0 0 1-16 0zM12 19v3M8 12h8"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="101" lengthAdjust="spacingAndGlyphs">Motor Interfaces</text>
+</svg>

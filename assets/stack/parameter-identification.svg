@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="191" height="30" viewBox="0 0 191 30" role="img" aria-label="Parameter Identification">
+ <title>Parameter Identification</title>
+ <style>
+  rect{fill:#e4f9f3;stroke:#a3e5d6} g{color:#008a75} text{fill:#046456}
+  @media (prefers-color-scheme:dark){rect{fill:#0e322e;stroke:#26645b} g{color:#4ddbb8} text{fill:#99f0d8}}
+ </style>
+ <rect x=".5" y=".5" width="190" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M3 3v18h18M6 17 20 5M7 11h.2M12 7h.2M16 13h.2M20 10h.2"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="148" lengthAdjust="spacingAndGlyphs">Parameter Identification</text>
+</svg>

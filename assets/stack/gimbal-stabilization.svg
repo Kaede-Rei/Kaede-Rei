@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="30" viewBox="0 0 167 30" role="img" aria-label="Gimbal Stabilization">
+ <title>Gimbal Stabilization</title>
+ <style>
+  rect{fill:#e4f9f3;stroke:#a3e5d6} g{color:#008a75} text{fill:#046456}
+  @media (prefers-color-scheme:dark){rect{fill:#0e322e;stroke:#26645b} g{color:#4ddbb8} text{fill:#99f0d8}}
+ </style>
+ <rect x=".5" y=".5" width="166" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 6v5a10 10 0 0 0 20 0V6M12 3v3M6 6h12v10H6zM12 21v2M9.5 11a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="124" lengthAdjust="spacingAndGlyphs">Gimbal Stabilization</text>
+</svg>

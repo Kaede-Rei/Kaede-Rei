@@ -98,98 +98,98 @@
 <tr><td colspan="2" align="left"><h3><a href="https://kaede-rei.github.io/learning-path/robot-arm-development">🦾 机械臂系统开发</a></h3><p>接入一台新机械臂时，我先核对模型关节与电机的对应关系，再用实测数据校正重力模型，最后回放轨迹，检查整臂的跟踪误差</p></td></tr>
 <tr>
 <td width="23%"><strong>模型计算</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/URDF%20%26%20Xacro-6242AD?style=flat-square" height="27" alt="URDF & Xacro" /> <img src="https://img.shields.io/badge/Kinematics-6242AD?style=flat-square" height="27" alt="Kinematics" /> <img src="https://img.shields.io/badge/Rigid%20Body%20Dynamics-6242AD?style=flat-square" height="27" alt="Rigid Body Dynamics" /></td>
+<td width="77%"><img src="assets/stack/urdf-xacro.svg" alt="URDF &amp; Xacro" /> <img src="assets/stack/kinematics.svg" alt="Kinematics" /> <img src="assets/stack/rigid-body-dynamics.svg" alt="Rigid Body Dynamics" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>关节接入</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Joint%20Mapping-6242AD?style=flat-square" height="27" alt="Joint Mapping" /> <img src="https://img.shields.io/badge/Motor%20Interfaces-6242AD?style=flat-square" height="27" alt="Motor Interfaces" /> <img src="https://img.shields.io/badge/Feedback%20Checks-6242AD?style=flat-square" height="27" alt="Feedback Checks" /></td>
+<td width="77%"><img src="assets/stack/joint-mapping.svg" alt="Joint Mapping" /> <img src="assets/stack/motor-interfaces.svg" alt="Motor Interfaces" /> <img src="assets/stack/feedback-checks.svg" alt="Feedback Checks" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>辨识与整定</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Parameter%20Identification-6242AD?style=flat-square" height="27" alt="Parameter Identification" /> <img src="https://img.shields.io/badge/Gravity%20Calibration-6242AD?style=flat-square" height="27" alt="Gravity Calibration" /> <img src="https://img.shields.io/badge/Gain%20Tuning-6242AD?style=flat-square" height="27" alt="Gain Tuning" /></td>
+<td width="77%"><img src="assets/stack/parameter-identification.svg" alt="Parameter Identification" /> <img src="assets/stack/gravity-calibration.svg" alt="Gravity Calibration" /> <img src="assets/stack/gain-tuning.svg" alt="Gain Tuning" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>动力学控制</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Gravity%20Compensation-6242AD?style=flat-square" height="27" alt="Gravity Compensation" /> <img src="https://img.shields.io/badge/Impedance%20Control-6242AD?style=flat-square" height="27" alt="Impedance Control" /> <img src="https://img.shields.io/badge/Admittance%20Control-6242AD?style=flat-square" height="27" alt="Admittance Control" /></td>
+<td width="77%"><img src="assets/stack/gravity-compensation.svg" alt="Gravity Compensation" /> <img src="assets/stack/impedance-control.svg" alt="Impedance Control" /> <img src="assets/stack/admittance-control.svg" alt="Admittance Control" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>规划与执行</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Motion%20Planning-6242AD?style=flat-square" height="27" alt="Motion Planning" /> <img src="https://img.shields.io/badge/Trajectory%20Generation-6242AD?style=flat-square" height="27" alt="Trajectory Generation" /> <img src="https://img.shields.io/badge/Collision%20Checking-6242AD?style=flat-square" height="27" alt="Collision Checking" /></td>
+<td width="77%"><img src="assets/stack/motion-planning.svg" alt="Motion Planning" /> <img src="assets/stack/trajectory-generation.svg" alt="Trajectory Generation" /> <img src="assets/stack/collision-checking.svg" alt="Collision Checking" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>示教与操作</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Teleoperation-6242AD?style=flat-square" height="27" alt="Teleoperation" /> <img src="https://img.shields.io/badge/Teaching%20%26%20Playback-6242AD?style=flat-square" height="27" alt="Teaching & Playback" /> <img src="https://img.shields.io/badge/Gripper%20Control-6242AD?style=flat-square" height="27" alt="Gripper Control" /></td>
+<td width="77%"><img src="assets/stack/teleoperation.svg" alt="Teleoperation" /> <img src="assets/stack/teaching-playback.svg" alt="Teaching &amp; Playback" /> <img src="assets/stack/gripper-control.svg" alt="Gripper Control" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>软件工具</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Pinocchio-6242AD?style=flat-square" height="27" alt="Pinocchio" /> <img src="https://img.shields.io/badge/MoveIt%202-6242AD?style=flat-square" height="27" alt="MoveIt 2" /> <img src="https://img.shields.io/badge/ros2__control-6242AD?style=flat-square" height="27" alt="ros2_control" /></td>
+<td width="77%"><img src="assets/stack/pinocchio.svg" alt="Pinocchio" /> <img src="assets/stack/moveit-2.svg" alt="MoveIt 2" /> <img src="assets/stack/ros2-control.svg" alt="ros2_control" /></td>
 </tr>
 <tr><td colspan="2" align="left"><h3><a href="https://kaede-rei.github.io/learning-path/electrical-control">⚙️ MCU 固件与嵌入式控制</a></h3><p>我把设备驱动、板级适配和整机任务分开。调试时，从控制指令追到总线报文，再对照传感器反馈，确认执行器实际做了什么</p></td></tr>
 <tr>
 <td width="23%"><strong>固件架构</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Layered%20Design-0B726B?style=flat-square" height="27" alt="Layered Design" /> <img src="https://img.shields.io/badge/Device%20Abstraction-0B726B?style=flat-square" height="27" alt="Device Abstraction" /> <img src="https://img.shields.io/badge/Dependency%20Injection-0B726B?style=flat-square" height="27" alt="Dependency Injection" /></td>
+<td width="77%"><img src="assets/stack/layered-design.svg" alt="Layered Design" /> <img src="assets/stack/device-abstraction.svg" alt="Device Abstraction" /> <img src="assets/stack/dependency-injection.svg" alt="Dependency Injection" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>板级接入</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Arm-0B726B?style=flat-square&amp;logo=arm&amp;logoColor=white" height="27" alt="Arm" /> <img src="https://img.shields.io/badge/STM32-0B726B?style=flat-square&amp;logo=stmicroelectronics&amp;logoColor=white" height="27" alt="STM32" /> <img src="https://img.shields.io/badge/HAL-0B726B?style=flat-square" height="27" alt="HAL" /></td>
+<td width="77%"><img src="assets/stack/arm.svg" alt="Arm" /> <img src="assets/stack/stm32.svg" alt="STM32" /> <img src="assets/stack/hal.svg" alt="HAL" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>设备驱动</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Motor%20Drivers-0B726B?style=flat-square" height="27" alt="Motor Drivers" /> <img src="https://img.shields.io/badge/IMU-0B726B?style=flat-square" height="27" alt="IMU" /> <img src="https://img.shields.io/badge/RC%20Receivers-0B726B?style=flat-square" height="27" alt="RC Receivers" /></td>
+<td width="77%"><img src="assets/stack/motor-drivers.svg" alt="Motor Drivers" /> <img src="assets/stack/imu.svg" alt="IMU" /> <img src="assets/stack/rc-receivers.svg" alt="RC Receivers" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>总线通信</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/CAN%20Bus-0B726B?style=flat-square" height="27" alt="CAN Bus" /> <img src="https://img.shields.io/badge/UART-0B726B?style=flat-square" height="27" alt="UART" /> <img src="https://img.shields.io/badge/SPI-0B726B?style=flat-square" height="27" alt="SPI" /></td>
+<td width="77%"><img src="assets/stack/can-bus.svg" alt="CAN Bus" /> <img src="assets/stack/uart.svg" alt="UART" /> <img src="assets/stack/spi.svg" alt="SPI" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>实时运行</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Task%20Scheduling-0B726B?style=flat-square" height="27" alt="Task Scheduling" /> <img src="https://img.shields.io/badge/Interrupt%20Handling-0B726B?style=flat-square" height="27" alt="Interrupt Handling" /> <img src="https://img.shields.io/badge/Timeouts-0B726B?style=flat-square" height="27" alt="Timeouts" /></td>
+<td width="77%"><img src="assets/stack/task-scheduling.svg" alt="Task Scheduling" /> <img src="assets/stack/interrupt-handling.svg" alt="Interrupt Handling" /> <img src="assets/stack/timeouts.svg" alt="Timeouts" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>反馈与估计</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Sensor%20Calibration-0B726B?style=flat-square" height="27" alt="Sensor Calibration" /> <img src="https://img.shields.io/badge/Attitude%20Estimation-0B726B?style=flat-square" height="27" alt="Attitude Estimation" /> <img src="https://img.shields.io/badge/Odometry-0B726B?style=flat-square" height="27" alt="Odometry" /></td>
+<td width="77%"><img src="assets/stack/sensor-calibration.svg" alt="Sensor Calibration" /> <img src="assets/stack/attitude-estimation.svg" alt="Attitude Estimation" /> <img src="assets/stack/odometry.svg" alt="Odometry" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>运动控制</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Closed--Loop%20Control-0B726B?style=flat-square" height="27" alt="Closed-Loop Control" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0B726B?style=flat-square" height="27" alt="Swerve Drive" /> <img src="https://img.shields.io/badge/Gimbal%20Stabilization-0B726B?style=flat-square" height="27" alt="Gimbal Stabilization" /></td>
+<td width="77%"><img src="assets/stack/closed-loop-control.svg" alt="Closed-Loop Control" /> <img src="assets/stack/swerve-drive.svg" alt="Swerve Drive" /> <img src="assets/stack/gimbal-stabilization.svg" alt="Gimbal Stabilization" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>整机协调</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/HFSM-0B726B?style=flat-square" height="27" alt="HFSM" /> <img src="https://img.shields.io/badge/Control%20Handover-0B726B?style=flat-square" height="27" alt="Control Handover" /> <img src="https://img.shields.io/badge/Fault%20Recovery-0B726B?style=flat-square" height="27" alt="Fault Recovery" /></td>
+<td width="77%"><img src="assets/stack/hfsm.svg" alt="HFSM" /> <img src="assets/stack/control-handover.svg" alt="Control Handover" /> <img src="assets/stack/fault-recovery.svg" alt="Fault Recovery" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>调试与验证</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Hardware%20Bring--up-0B726B?style=flat-square" height="27" alt="Hardware Bring-up" /> <img src="https://img.shields.io/badge/Protocol%20Debugging-0B726B?style=flat-square" height="27" alt="Protocol Debugging" /> <img src="https://img.shields.io/badge/Host%20Tests-0B726B?style=flat-square" height="27" alt="Host Tests" /></td>
+<td width="77%"><img src="assets/stack/hardware-bring-up.svg" alt="Hardware Bring-up" /> <img src="assets/stack/protocol-debugging.svg" alt="Protocol Debugging" /> <img src="assets/stack/host-tests.svg" alt="Host Tests" /></td>
 </tr>
 <tr><td colspan="2" align="left"><h3>🧩 系统集成、视觉与机器人学习</h3></td></tr>
 <tr>
 <td width="23%"><strong>系统集成</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/ROS%202-345781?style=flat-square&amp;logo=ros&amp;logoColor=white" height="27" alt="ROS 2" /> <img src="https://img.shields.io/badge/Behavior%20Trees-345781?style=flat-square" height="27" alt="Behavior Trees" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-345781?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" height="27" alt="Raspberry Pi" /></td>
+<td width="77%"><img src="assets/stack/ros-2.svg" alt="ROS 2" /> <img src="assets/stack/behavior-trees.svg" alt="Behavior Trees" /> <img src="assets/stack/raspberry-pi.svg" alt="Raspberry Pi" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>仿真联调</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/MuJoCo-345781?style=flat-square" height="27" alt="MuJoCo" /> <img src="https://img.shields.io/badge/ROS%202%20Actions-345781?style=flat-square" height="27" alt="ROS 2 Actions" /> <img src="https://img.shields.io/badge/Frame%20Transforms-345781?style=flat-square" height="27" alt="Frame Transforms" /></td>
+<td width="77%"><img src="assets/stack/mujoco.svg" alt="MuJoCo" /> <img src="assets/stack/ros-2-actions.svg" alt="ROS 2 Actions" /> <img src="assets/stack/frame-transforms.svg" alt="Frame Transforms" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>视觉标定</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/OpenCV-345781?style=flat-square&amp;logo=opencv&amp;logoColor=white" height="27" alt="OpenCV" /> <img src="https://img.shields.io/badge/RGB--D-345781?style=flat-square" height="27" alt="RGB-D" /> <img src="https://img.shields.io/badge/Hand%E2%80%93Eye%20Calibration-345781?style=flat-square" height="27" alt="Hand–Eye Calibration" /></td>
+<td width="77%"><img src="assets/stack/opencv.svg" alt="OpenCV" /> <img src="assets/stack/rgb-d.svg" alt="RGB-D" /> <img src="assets/stack/hand-eye-calibration.svg" alt="Hand–Eye Calibration" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>模仿学习</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/LeRobot-345781?style=flat-square&amp;logo=huggingface&amp;logoColor=white" height="27" alt="LeRobot" /> <img src="https://img.shields.io/badge/ACT-345781?style=flat-square" height="27" alt="ACT" /> <img src="https://img.shields.io/badge/SmolVLA-345781?style=flat-square" height="27" alt="SmolVLA" /></td>
+<td width="77%"><img src="assets/stack/lerobot.svg" alt="LeRobot" /> <img src="assets/stack/act.svg" alt="ACT" /> <img src="assets/stack/smolvla.svg" alt="SmolVLA" /></td>
 </tr>
 <tr><td colspan="2" align="left"><h3>🛠️ 编程语言与开发工具</h3></td></tr>
 <tr>
 <td width="23%"><strong>编程语言</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/C-47596F?style=flat-square&amp;logo=c&amp;logoColor=white" height="27" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B17-47596F?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" height="27" alt="C++17" /> <img src="https://img.shields.io/badge/Python-47596F?style=flat-square&amp;logo=python&amp;logoColor=white" height="27" alt="Python" /></td>
+<td width="77%"><img src="assets/stack/c.svg" alt="C" /> <img src="assets/stack/cpp17.svg" alt="C++17" /> <img src="assets/stack/python.svg" alt="Python" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>开发环境</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/Linux-47596F?style=flat-square&amp;logo=linux&amp;logoColor=white" height="27" alt="Linux" /> <img src="https://img.shields.io/badge/Ubuntu-47596F?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" height="27" alt="Ubuntu" /> <img src="https://img.shields.io/badge/Bash-47596F?style=flat-square&amp;logo=gnubash&amp;logoColor=white" height="27" alt="Bash" /></td>
+<td width="77%"><img src="assets/stack/linux.svg" alt="Linux" /> <img src="assets/stack/ubuntu.svg" alt="Ubuntu" /> <img src="assets/stack/bash.svg" alt="Bash" /></td>
 </tr>
 <tr>
 <td width="23%"><strong>构建与协作</strong></td>
-<td width="77%"><img src="https://img.shields.io/badge/CMake-47596F?style=flat-square&amp;logo=cmake&amp;logoColor=white" height="27" alt="CMake" /> <img src="https://img.shields.io/badge/Git-47596F?style=flat-square&amp;logo=git&amp;logoColor=white" height="27" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-47596F?style=flat-square&amp;logo=github&amp;logoColor=white" height="27" alt="GitHub" /></td>
+<td width="77%"><img src="assets/stack/cmake.svg" alt="CMake" /> <img src="assets/stack/git.svg" alt="Git" /> <img src="assets/stack/github.svg" alt="GitHub" /></td>
 </tr>
 </table>
 
@@ -197,9 +197,9 @@
 <summary>界面开发经历与 AI 辅助工具</summary>
 
 <p><strong>早期使用过的界面工具</strong></p>
-<p><img src="https://img.shields.io/badge/Qt-47596F?style=flat-square&amp;logo=qt&amp;logoColor=white" height="27" alt="Qt" /></p>
+<p><img src="assets/stack/qt.svg" alt="Qt" /></p>
 <p><strong>AI 生成的界面代码所用技术</strong></p>
-<p><img src="https://img.shields.io/badge/TypeScript-47596F?style=flat-square&amp;logo=typescript&amp;logoColor=white" height="27" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-47596F?style=flat-square&amp;logo=react&amp;logoColor=white" height="27" alt="React" /> <img src="https://img.shields.io/badge/Electron-47596F?style=flat-square&amp;logo=electron&amp;logoColor=white" height="27" alt="Electron" /></p>
+<p><img src="assets/stack/typescript.svg" alt="TypeScript" /> <img src="assets/stack/react.svg" alt="React" /> <img src="assets/stack/electron.svg" alt="Electron" /></p>
 
 </details>
 

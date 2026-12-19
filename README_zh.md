@@ -2,15 +2,15 @@
 <p align="right"><strong>中文</strong> · <a href="README.md">English</a></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C55%3A6D28D9%2C100%3A0D9488&amp;height=190&amp;section=header&amp;text=Kaede%20Rei&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Robotics%20Developer&amp;descSize=18&amp;descAlignY=59&amp;animation=fadeIn" alt="Kaede Rei — Robotics Developer" width="100%" /></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Robotic%20Arms-7C3AED?style=for-the-badge" alt="Robotic Arms" />
-  <img src="https://img.shields.io/badge/Embedded%20Software-0D9488?style=for-the-badge" alt="Embedded Software" />
-  <img src="https://img.shields.io/badge/System%20Integration-2563EB?style=for-the-badge" alt="System Integration" />
+  <img src="assets/stack/robotic-arms.svg" alt="Robotic Arms" />
+  <img src="assets/stack/embedded-software.svg" alt="Embedded Software" />
+  <img src="assets/stack/system-integration.svg" alt="System Integration" />
 </p>
 <p align="center"><strong>🤖 机器人开发者</strong><br />🎓 华南农业大学本科生 &nbsp; · &nbsp; 🌱 AgroTech-SCAU 会长层成员</p>
 <p align="center">
-  <a href="https://kaede-rei.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
-  <a href="mailto:kaerei86@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/AgroTech-SCAU"><img src="https://img.shields.io/badge/AgroTech%20SCAU-0D9488?style=flat-square&amp;logo=github&amp;logoColor=white" alt="AgroTech SCAU" /></a>
+  <a href="https://kaede-rei.github.io/"><img src="assets/stack/website.svg" alt="Website" /></a>
+  <a href="mailto:kaerei86@gmail.com"><img src="assets/stack/gmail.svg" alt="Gmail" /></a>
+  <a href="https://github.com/AgroTech-SCAU"><img src="assets/stack/agrotech-scau.svg" alt="AgroTech SCAU" /></a>
 </p>
 
 ## 👋 关于我
@@ -23,7 +23,7 @@
 <tr>
 <td colspan="2" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
-<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
+<p><img src="assets/stack/cpp17.svg" alt="C++17" /> <img src="assets/stack/dynamics.svg" alt="Dynamics" /></p>
 <p>我用 C++17 和 Pinocchio 开发串联机械臂控制内核，实现重力补偿、阻抗与导纳控制。在 SerialArm Studio 中，我先核对关节映射、辨识动力学参数，再整定控制增益。这套内核也用在茶叶采摘双臂上，为 HX-10HM 主臂提供重力补偿，配合 RM65-B 从臂做遥操作</p>
 <p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core#快速开始">接入指南</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux 下载</a></sub></p>
 </td>
@@ -31,13 +31,13 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
-<p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0D9488?style=flat-square" alt="Swerve Drive" /></p>
+<p><img src="assets/stack/stm32.svg" alt="STM32" /> <img src="assets/stack/swerve-drive.svg" alt="Swerve Drive" /></p>
 <p>这是我目前最完整的 MCU 工程。我用 STM32 协调舵轮底盘、五轴机械臂与吸盘，实现遥控、主从遥操作与自主控制之间的切换。比赛任务用 YASMIN 编排，后续比赛我计划继续使用 Atlas</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_control.c">控制逻辑</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_fsm.c">模式切换</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 三轴增稳云台</a></h3>
-<p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
+<p><img src="assets/stack/stm32h723.svg" alt="STM32H723" /> <img src="assets/stack/imu.svg" alt="IMU" /></p>
 <p>我在云台团队中开发 STM32 固件，处理电机上电握手、手动重瞄和三轴增益整定。重新接管时，控制器先检查反馈与机械限位，再按当前朝向恢复增稳</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">姿态估计</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">三轴控制</a></sub></p>
 </td>
@@ -45,13 +45,13 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL">🦾 Dual-DM-Arm-LeRobot</a></h3>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/LeRobot-7C3AED?style=flat-square" alt="LeRobot" /></p>
+<p><img src="assets/stack/python.svg" alt="Python" /> <img src="assets/stack/lerobot.svg" alt="LeRobot" /></p>
 <p>我把 Dynamixel 主臂和达妙从臂接入 LeRobot，采集单臂和双臂示教数据。录制后，我用脚本平滑轨迹、插值处理数据，再训练和运行 ACT 与 SmolVLA 策略</p>
 <p><sub><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/lerobot_robot_multi_robots">硬件适配</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/scripts">实验脚本</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Shared MCU SDK</a></h3>
-<p><img src="https://img.shields.io/badge/C-00599C?style=flat-square" alt="C" /> <img src="https://img.shields.io/badge/Firmware%20Architecture-0D9488?style=flat-square" alt="Firmware Architecture" /></p>
+<p><img src="assets/stack/c.svg" alt="C" /> <picture><source media="(max-width: 480px)" srcset="assets/stack/firmware-architecture-compact.svg" /><img src="assets/stack/firmware-architecture.svg" alt="Firmware Architecture" /></picture></p>
 <p>从整车项目里提取公共驱动时，我把板级 I/O、设备协议和应用状态机分开。达妙和大疆电机使用同一套控制接口，驱动层处理各自的报文格式。Longinus 正在尝试接入这套接口，整车验证尚未完成</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">架构说明</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus 接入计划</a></sub></p>
 </td>
@@ -248,9 +248,9 @@
 ## 📫 联系我
 
 <p align="center">
-  <a href="https://kaede-rei.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
-  <a href="mailto:kaerei86@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/AgroTech-SCAU"><img src="https://img.shields.io/badge/AgroTech%20SCAU-0D9488?style=flat-square&amp;logo=github&amp;logoColor=white" alt="AgroTech SCAU" /></a>
+  <a href="https://kaede-rei.github.io/"><img src="assets/stack/website.svg" alt="Website" /></a>
+  <a href="mailto:kaerei86@gmail.com"><img src="assets/stack/gmail.svg" alt="Gmail" /></a>
+  <a href="https://github.com/AgroTech-SCAU"><img src="assets/stack/agrotech-scau.svg" alt="AgroTech SCAU" /></a>
 </p>
 
 <p align="center"><a href="mailto:kaerei@foxmail.com">备用邮箱：kaerei@foxmail.com</a></p>

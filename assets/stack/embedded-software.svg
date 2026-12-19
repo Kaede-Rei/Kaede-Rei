@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="30" viewBox="0 0 168 30" role="img" aria-label="Embedded Software">
+ <title>Embedded Software</title>
+ <style>
+  rect{fill:#e4f9f3;stroke:#a3e5d6} g{color:#008a75} text{fill:#046456}
+  @media (prefers-color-scheme:dark){rect{fill:#0e322e;stroke:#26645b} g{color:#4ddbb8} text{fill:#99f0d8}}
+ </style>
+ <rect x=".5" y=".5" width="167" height="29" rx="9"/>
+ <g transform="translate(9 6.5) scale(.70833)">
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M5 5h14v14H5zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3M10 10h4v4h-4z"/>
+ </g>
+ <text x="32" y="19.5" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" textLength="125" lengthAdjust="spacingAndGlyphs">Embedded Software</text>
+</svg>

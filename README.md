@@ -2,15 +2,15 @@
 <p align="right"><a href="README_zh.md">中文</a> · <strong>English</strong></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C55%3A6D28D9%2C100%3A0D9488&amp;height=190&amp;section=header&amp;text=Kaede%20Rei&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Robotics%20Developer&amp;descSize=18&amp;descAlignY=59&amp;animation=fadeIn" alt="Kaede Rei — Robotics Developer" width="100%" /></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Robotic%20Arms-7C3AED?style=for-the-badge" alt="Robotic Arms" />
-  <img src="https://img.shields.io/badge/Embedded%20Software-0D9488?style=for-the-badge" alt="Embedded Software" />
-  <img src="https://img.shields.io/badge/System%20Integration-2563EB?style=for-the-badge" alt="System Integration" />
+  <img src="assets/stack/robotic-arms.svg" alt="Robotic Arms" />
+  <img src="assets/stack/embedded-software.svg" alt="Embedded Software" />
+  <img src="assets/stack/system-integration.svg" alt="System Integration" />
 </p>
 <p align="center"><strong>🤖 Robotics Developer</strong><br />🎓 SCAU Undergraduate &nbsp; · &nbsp; 🌱 AgroTech-SCAU Leadership Team</p>
 <p align="center">
-  <a href="https://kaede-rei.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
-  <a href="mailto:kaerei86@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/AgroTech-SCAU"><img src="https://img.shields.io/badge/AgroTech%20SCAU-0D9488?style=flat-square&amp;logo=github&amp;logoColor=white" alt="AgroTech SCAU" /></a>
+  <a href="https://kaede-rei.github.io/"><img src="assets/stack/website.svg" alt="Website" /></a>
+  <a href="mailto:kaerei86@gmail.com"><img src="assets/stack/gmail.svg" alt="Gmail" /></a>
+  <a href="https://github.com/AgroTech-SCAU"><img src="assets/stack/agrotech-scau.svg" alt="AgroTech SCAU" /></a>
 </p>
 
 ## 👋 About Me
@@ -23,7 +23,7 @@ I work on agricultural robots at South China Agricultural University. My main fo
 <tr>
 <td colspan="2" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/SerialArm-Core">🦾 SerialArm-Core</a></h3>
-<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square" alt="C++17" /> <img src="https://img.shields.io/badge/Dynamics-7C3AED?style=flat-square" alt="Dynamics" /></p>
+<p><img src="assets/stack/cpp17.svg" alt="C++17" /> <img src="assets/stack/dynamics.svg" alt="Dynamics" /></p>
 <p>I built a C++17 control library for serial arms with Pinocchio. It supports gravity compensation, impedance control, and admittance control. In SerialArm Studio, I check joint mappings, identify dynamics parameters, and tune gains. On our tea-picking robot, I used the library to compensate for gravity on the HX-10HM leader arms while teleoperating RM65-B followers.</p>
 <p><sub><a href="https://github.com/Kaede-Rei/SerialArm-Core/blob/main/README_en.md#quick-start">Getting started</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/SerialArm-Core/releases/latest">Linux packages</a></sub></p>
 </td>
@@ -31,13 +31,13 @@ I work on agricultural robots at South China Agricultural University. My main fo
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas">🤖 Atlas</a></h3>
-<p><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" /> <img src="https://img.shields.io/badge/Swerve%20Drive-0D9488?style=flat-square" alt="Swerve Drive" /></p>
+<p><img src="assets/stack/stm32.svg" alt="STM32" /> <img src="assets/stack/swerve-drive.svg" alt="Swerve Drive" /></p>
 <p>Atlas is my most complete MCU project. My STM32 firmware coordinates a swerve drive, five-axis arm, and suction gripper across RC, teleoperation, and autonomous modes. I also wrote the YASMIN mission logic. I plan to use Atlas again in competition.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_control.c">Control logic</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Atlas/blob/main/Atlas/chassis_control_code/src/app/app_fsm.c">State machine</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal">🎯 Three-Axis Gimbal</a></h3>
-<p><img src="https://img.shields.io/badge/STM32H723-03234B?style=flat-square" alt="STM32H723" /> <img src="https://img.shields.io/badge/IMU-0D9488?style=flat-square" alt="IMU" /></p>
+<p><img src="assets/stack/stm32h723.svg" alt="STM32H723" /> <img src="assets/stack/imu.svg" alt="IMU" /></p>
 <p>I work on the gimbal team’s STM32 firmware. I implemented manual aiming, fixed motor handshakes at startup, and tuned the three axes. On takeover, the controller checks feedback and joint limits before stabilizing at the new orientation.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/service/attitude.c">Attitude</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal/blob/main/src/domain/gimbal_control.c">Control loop</a></sub></p>
 </td>
@@ -45,13 +45,13 @@ I work on agricultural robots at South China Agricultural University. My main fo
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL">🦾 Dual-DM-Arm-LeRobot</a></h3>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/LeRobot-7C3AED?style=flat-square" alt="LeRobot" /></p>
+<p><img src="assets/stack/python.svg" alt="Python" /> <img src="assets/stack/lerobot.svg" alt="LeRobot" /></p>
 <p>I connected Dynamixel leaders and DaMiao followers to LeRobot for single-arm and bimanual teleoperation. I recorded demonstrations, wrote trajectory smoothing and interpolation tools, and ran training and inference with ACT and SmolVLA.</p>
 <p><sub><a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/lerobot_robot_multi_robots">Hardware integration</a> &nbsp;·&nbsp; <a href="https://github.com/Kaede-Rei/Dual-DM-Arm-LeRobot/tree/IL-RL/scripts">Scripts</a></sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard">⚙️ Shared MCU SDK</a></h3>
-<p><img src="https://img.shields.io/badge/C-00599C?style=flat-square" alt="C" /> <img src="https://img.shields.io/badge/Firmware%20Architecture-0D9488?style=flat-square" alt="Firmware Architecture" /></p>
+<p><img src="assets/stack/c.svg" alt="C" /> <picture><source media="(max-width: 480px)" srcset="assets/stack/firmware-architecture-compact.svg" /><img src="assets/stack/firmware-architecture.svg" alt="Firmware Architecture" /></picture></p>
 <p>I separated board I/O, device protocols, and application state machines when extracting drivers from robot firmware. DaMiao and DJI motors share a control interface. Each driver handles its own message format. Integration with Longinus is still in progress.</p>
 <p><sub><a href="https://github.com/AgroTech-SCAU/Embedded-Electronic-Control-Standard/blob/main/docs/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="https://github.com/AgroTech-SCAU/Competition-Robot-2026-Longinus/blob/main/docs/plan.md">Longinus</a></sub></p>
 </td>
@@ -248,9 +248,9 @@ I work on agricultural robots at South China Agricultural University. My main fo
 ## 📫 Get in Touch
 
 <p align="center">
-  <a href="https://kaede-rei.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
-  <a href="mailto:kaerei86@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/AgroTech-SCAU"><img src="https://img.shields.io/badge/AgroTech%20SCAU-0D9488?style=flat-square&amp;logo=github&amp;logoColor=white" alt="AgroTech SCAU" /></a>
+  <a href="https://kaede-rei.github.io/"><img src="assets/stack/website.svg" alt="Website" /></a>
+  <a href="mailto:kaerei86@gmail.com"><img src="assets/stack/gmail.svg" alt="Gmail" /></a>
+  <a href="https://github.com/AgroTech-SCAU"><img src="assets/stack/agrotech-scau.svg" alt="AgroTech SCAU" /></a>
 </p>
 
 <p align="center"><a href="mailto:kaerei@foxmail.com">Alternative: kaerei@foxmail.com</a></p>

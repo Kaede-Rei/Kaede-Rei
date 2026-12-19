@@ -1,14 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="157" viewBox="0 0 390 157" role="img">
  <title>Kaede Rei — Robotics Developer · SCAU Undergraduate · AgroTech-SCAU Leadership Team</title>
+ <style>
+  @keyframes drift { from { transform:translateX(0) } to { transform:translateX(-390px) } }
+  @keyframes tint { from { opacity:0 } to { opacity:1 } }
+  @media (prefers-reduced-motion: no-preference) {
+   .front { animation:drift 10s linear infinite }
+   .back { animation:drift 20s linear infinite reverse }
+   .tint { animation:tint 10s ease-in-out infinite alternate }
+  }
+ </style>
  <defs>
   <linearGradient id="flow">
    <stop stop-color="#3f467a"/><stop offset=".47" stop-color="#6948bc"/><stop offset="1" stop-color="#168894"/>
   </linearGradient>
-  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".85" fill="white" opacity=".105"/></pattern>
+  <linearGradient id="tide">
+   <stop stop-color="#55438f"/><stop offset=".32" stop-color="#674bc2"/><stop offset=".69" stop-color="#3865a7"/><stop offset="1" stop-color="#168d91"/>
+  </linearGradient>
+  <clipPath id="rear"><path class="back" d="M0 148c32.5 3.14 65 6 97.5 6s65 -2.86 97.5 -6s65 -6 97.5 -6s65 2.86 97.5 6c32.5 3.14 65 6 97.5 6s65 -2.86 97.5 -6s65 -6 97.5 -6s65 2.86 97.5 6V-1H0Z"/></clipPath>
+  <clipPath id="crest"><path class="front" d="M0 140c32.5 -3.14 65 -6 97.5 -6s65 2.86 97.5 6s65 6 97.5 6s65 -2.86 97.5 -6c32.5 -3.14 65 -6 97.5 -6s65 2.86 97.5 6s65 6 97.5 6s65 -2.86 97.5 -6V-1H0Z"/></clipPath>
  </defs>
- <path d="M0 0H390V149C287 133 147 171 0 139Z" fill="url(#flow)" opacity=".4"/>
- <path d="M0 0H390V139C270 158 107 126 0 146Z" fill="url(#flow)"/>
- <path d="M0 0H390V139C270 158 107 126 0 146Z" fill="url(#grid)"/>
+ <rect width="390" height="157" fill="url(#flow)" clip-path="url(#rear)" opacity=".4"/>
+ <g clip-path="url(#crest)">
+  <rect width="390" height="157" fill="url(#flow)"/>
+  <rect class="tint" width="390" height="157" fill="url(#tide)" opacity="0"/>
+ </g>
  <g text-anchor="middle" transform="translate(195 0)" fill="white" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
   <text y="48" font-size="34" font-weight="bold" letter-spacing="-.8">Kaede Rei</text>
   <text y="74" font-size="16" font-weight="bold" letter-spacing=".45">Robotics Developer</text>

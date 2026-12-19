@@ -1,5 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 50">
- <defs><linearGradient id="flow"><stop stop-color="#3f467a"/><stop offset=".5" stop-color="#7354cb"/><stop offset="1" stop-color="#158c96"/></linearGradient></defs>
- <path d="M0 21Q220 48 470 18T900 29V50H0Z" fill="url(#flow)" opacity=".36"/>
- <path d="M0 11C300 61 630 -17 900 20V50H0Z" fill="url(#flow)"/>
+ <style>
+  @keyframes drift { from { transform:translateX(0) } to { transform:translateX(-900px) } }
+  @keyframes tint { from { opacity:0 } to { opacity:1 } }
+  @media (prefers-reduced-motion: no-preference) {
+   .front { animation:drift 10s linear infinite }
+   .back { animation:drift 20s linear infinite reverse }
+   .tint { animation:tint 10s ease-in-out infinite alternate }
+  }
+ </style>
+ <defs>
+  <linearGradient id="flow">
+   <stop stop-color="#3f467a"/><stop offset=".47" stop-color="#6948bc"/><stop offset="1" stop-color="#168894"/>
+  </linearGradient>
+  <linearGradient id="tide">
+   <stop stop-color="#55438f"/><stop offset=".32" stop-color="#674bc2"/><stop offset=".69" stop-color="#3865a7"/><stop offset="1" stop-color="#168d91"/>
+  </linearGradient>
+  <clipPath id="rear"><path class="back" d="M0 16c75 -5.24 150 -10 225 -10s150 4.76 225 10s150 10 225 10s150 -4.76 225 -10c75 -5.24 150 -10 225 -10s150 4.76 225 10s150 10 225 10s150 -4.76 225 -10V51H0Z"/></clipPath>
+  <clipPath id="crest"><path class="front" d="M0 24c75 5.24 150 10 225 10s150 -4.76 225 -10s150 -10 225 -10s150 4.76 225 10c75 5.24 150 10 225 10s150 -4.76 225 -10s150 -10 225 -10s150 4.76 225 10V51H0Z"/></clipPath>
+ </defs>
+ <rect width="900" height="50" fill="url(#flow)" clip-path="url(#rear)" opacity=".4"/>
+ <g clip-path="url(#crest)">
+  <rect width="900" height="50" fill="url(#flow)"/>
+  <rect class="tint" width="900" height="50" fill="url(#tide)" opacity="0"/>
+ </g>
 </svg>

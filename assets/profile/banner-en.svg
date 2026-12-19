@@ -1,39 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="182" viewBox="0 0 900 182" role="img">
  <title>Kaede Rei — Robotics Developer · SCAU Undergraduate · AgroTech-SCAU Leadership Team</title>
+ <style>
+  @keyframes drift { from { transform:translateX(0) } to { transform:translateX(-900px) } }
+  @keyframes tint { from { opacity:0 } to { opacity:1 } }
+  @media (prefers-reduced-motion: no-preference) {
+   .front { animation:drift 10s linear infinite }
+   .back { animation:drift 20s linear infinite reverse }
+   .tint { animation:tint 10s ease-in-out infinite alternate }
+  }
+ </style>
  <defs>
   <linearGradient id="flow">
    <stop stop-color="#3f467a"/><stop offset=".47" stop-color="#6948bc"/><stop offset="1" stop-color="#168894"/>
   </linearGradient>
-  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".85" fill="white" opacity=".105"/></pattern>
+  <linearGradient id="tide">
+   <stop stop-color="#55438f"/><stop offset=".32" stop-color="#674bc2"/><stop offset=".69" stop-color="#3865a7"/><stop offset="1" stop-color="#168d91"/>
+  </linearGradient>
+  <clipPath id="rear"><path class="back" d="M0 169c75 4.71 150 9 225 9s150 -4.29 225 -9s150 -9 225 -9s150 4.29 225 9c75 4.71 150 9 225 9s150 -4.29 225 -9s150 -9 225 -9s150 4.29 225 9V-1H0Z"/></clipPath>
+  <clipPath id="crest"><path class="front" d="M0 158c75 -5.24 150 -10 225 -10s150 4.76 225 10s150 10 225 10s150 -4.76 225 -10c75 -5.24 150 -10 225 -10s150 4.76 225 10s150 10 225 10s150 -4.76 225 -10V-1H0Z"/></clipPath>
  </defs>
- <path d="M0 0H900V171C655 139 372 211 0 150Z" fill="url(#flow)" opacity=".4"/>
- <path d="M0 0H900V153C636 198 240 125 0 166Z" fill="url(#flow)"/>
- <path d="M0 0H900V153C636 198 240 125 0 166Z" fill="url(#grid)"/>
- <g fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round">
-  <!-- Planar linkage and end-effector path -->
-  <g opacity=".32" stroke-width="1.45">
-   <path d="M59 128h70M67 127l5-9h43l6 9M85 118v-10m15 10v-10M83 93L55 57m13-9 28 38M69 39l77 17m-2 13L66 53M158 70l15 17m-4 8-19-19"/>
-   <circle cx="93" cy="98" r="12"/><circle cx="93" cy="98" r="4"/>
-   <circle cx="56" cy="46" r="13"/><circle cx="56" cy="46" r="5"/>
-   <circle cx="154" cy="65" r="10"/><circle cx="154" cy="65" r="3"/>
-   <path d="M166 97l10-12 9 3-1 11m-18-2 5 9 10-1"/>
-  </g>
-  <g opacity=".22" stroke-dasharray="3 5">
-   <path d="M14 109A80 80 0 0 1 141 34M112 84a43 43 0 0 1 73-49M184 104Q214 139 243 85"/>
-   <circle cx="93" cy="98" r="27"/>
-  </g>
-  <path opacity=".4" d="M238 85h10m-5-5v10M38 46h36m-18-18v36M40 128h9"/>
-  <!-- MCU pins and traces -->
-  <g transform="translate(787 83)" opacity=".29" stroke-width="1.45">
-   <rect x="-29" y="-29" width="58" height="58" rx="6"/><rect x="-16" y="-16" width="32" height="32" rx="3"/>
-   <circle cx="-22" cy="-22" r="1.7" fill="white"/>
-   <path id="pins" d="M-20-29v-10m8 10v-10m8 10v-10m8 10v-10m8 10v-10m8 10v-10"/>
-   <use href="#pins" transform="rotate(90)"/><use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
-  </g>
-  <g stroke-width="1.3" opacity=".25">
-   <path d="M748 71h-27l-26-26h-30m83 34h-44l-15-15h-16m75 23h-20l-25 25h-24m69-17h-10l-18 18v15M775 44V24l-10-10m26 30V29l16-16h31M826 71h13l24-24h37m-74 32h37l16-16h21m-74 24h30l28 28h16m-74-20h14l16 16v16M799 122v12l16 16"/>
-   <circle cx="662" cy="45" r="3"/><circle cx="670" cy="64" r="3"/><circle cx="676" cy="112" r="3"/><circle cx="720" cy="131" r="3"/><circle cx="856" cy="130" r="3"/><circle cx="841" cy="13" r="3"/><circle cx="763" cy="12" r="3"/>
-  </g>
+ <rect width="900" height="182" fill="url(#flow)" clip-path="url(#rear)" opacity=".4"/>
+ <g clip-path="url(#crest)">
+  <rect width="900" height="182" fill="url(#flow)"/>
+  <rect class="tint" width="900" height="182" fill="url(#tide)" opacity="0"/>
  </g>
  <g text-anchor="middle" transform="translate(450 0)" fill="white" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
   <text y="67" font-size="48" font-weight="bold" letter-spacing="-.8">Kaede Rei</text>

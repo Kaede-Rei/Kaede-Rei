@@ -8,25 +8,59 @@
    .back { animation:drift 20s linear infinite reverse }
    .tint { animation:tint 10s ease-in-out infinite alternate }
   }
+  /* kaede-rei.github.io — home canvas */
+  svg {
+   --paper:#f8f5f0; --tone:#f0e9e5; --rose:#e8a9c2; --amber:#eec390;
+   --edge:#965a70; --ink:#292b31; --accent:#80435b; --muted:#605550;
+  }
+  @media (prefers-color-scheme: dark) {
+   svg {
+    --paper:#1b1d1c; --tone:#242124; --rose:#7b3e68; --amber:#78613b;
+    --edge:#d5a3b4; --ink:#eee9e3; --accent:#f0b9cb; --muted:#dfd6cf;
+   }
+  }
+  .paper { stop-color:var(--paper) }
+  .tone { stop-color:var(--tone) }
+  .rose { stop-color:var(--rose) }
+  .amber { stop-color:var(--amber) }
+  .edge { stop-color:var(--edge) }
  </style>
  <defs>
-  <linearGradient id="flow">
-   <stop stop-color="#3f467a"/><stop offset=".47" stop-color="#6948bc"/><stop offset="1" stop-color="#168894"/>
+  <linearGradient id="paper" x2=".36" y2="1">
+   <stop class="paper"/><stop offset=".58" class="tone"/><stop offset="1" class="paper"/>
   </linearGradient>
-  <linearGradient id="tide">
-   <stop stop-color="#55438f"/><stop offset=".32" stop-color="#674bc2"/><stop offset=".69" stop-color="#3865a7"/><stop offset="1" stop-color="#168d91"/>
+  <radialGradient id="rose" cx=".25" cy=".24" r=".59">
+   <stop class="rose" stop-opacity=".55"/><stop offset="1" class="rose" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="amber" cx=".8" cy=".62" r=".62">
+   <stop class="amber" stop-opacity=".55"/><stop offset="1" class="amber" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sunset" cx=".43" cy=".48" r=".62">
+   <stop class="rose" stop-opacity=".53"/><stop offset="1" class="rose" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="honey" cx=".94" cy=".25" r=".58">
+   <stop class="amber" stop-opacity=".59"/><stop offset="1" class="amber" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge">
+   <stop class="edge"/><stop offset=".52" class="rose"/><stop offset="1" class="amber"/>
   </linearGradient>
   <clipPath id="rear"><path class="back" d="M0 169c75 4.71 150 9 225 9s150 -4.29 225 -9s150 -9 225 -9s150 4.29 225 9c75 4.71 150 9 225 9s150 -4.29 225 -9s150 -9 225 -9s150 4.29 225 9V-1H0Z"/></clipPath>
   <clipPath id="crest"><path class="front" d="M0 158c75 -5.24 150 -10 225 -10s150 4.76 225 10s150 10 225 10s150 -4.76 225 -10c75 -5.24 150 -10 225 -10s150 4.76 225 10s150 10 225 10s150 -4.76 225 -10V-1H0Z"/></clipPath>
  </defs>
- <rect width="900" height="182" fill="url(#flow)" clip-path="url(#rear)" opacity=".4"/>
+ <rect width="900" height="182" fill="url(#edge)" clip-path="url(#rear)" opacity=".43"/>
  <g clip-path="url(#crest)">
-  <rect width="900" height="182" fill="url(#flow)"/>
-  <rect class="tint" width="900" height="182" fill="url(#tide)" opacity="0"/>
+  <rect width="900" height="182" fill="url(#paper)"/>
+  <rect width="900" height="182" fill="url(#amber)"/>
+  <rect width="900" height="182" fill="url(#rose)"/>
+  <g class="tint" opacity="0">
+   <rect width="900" height="182" fill="url(#paper)"/>
+   <rect width="900" height="182" fill="url(#honey)"/>
+   <rect width="900" height="182" fill="url(#sunset)"/>
+  </g>
  </g>
- <g text-anchor="middle" transform="translate(450 0)" fill="white" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+ <g text-anchor="middle" transform="translate(450 0)" fill="var(--ink)" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
   <text y="67" font-size="48" font-weight="bold" letter-spacing="-.8">Kaede Rei</text>
-  <text y="99" font-size="20" font-weight="bold" letter-spacing=".45">Robotics Developer</text>
-  <text y="129" font-size="15" fill="#f1efff">华南农业大学本科生   ·   AgroTech-SCAU 会长层成员</text>
+  <text y="99" font-size="20" font-weight="bold" letter-spacing=".45" fill="var(--accent)">Robotics Developer</text>
+  <text y="129" font-size="15" fill="var(--muted)">华南农业大学本科生   ·   AgroTech-SCAU 会长层成员</text>
  </g>
 </svg>

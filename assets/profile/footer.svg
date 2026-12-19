@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 50">
+ <defs><linearGradient id="flow"><stop stop-color="#3f467a"/><stop offset=".5" stop-color="#7354cb"/><stop offset="1" stop-color="#158c96"/></linearGradient></defs>
+ <path d="M0 21Q220 48 470 18T900 29V50H0Z" fill="url(#flow)" opacity=".36"/>
+ <path d="M0 11C300 61 630 -17 900 20V50H0Z" fill="url(#flow)"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="157" viewBox="0 0 390 157" role="img">
+ <title>Kaede Rei — Robotics Developer · SCAU Undergraduate · AgroTech-SCAU Leadership Team</title>
+ <defs>
+  <linearGradient id="flow">
+   <stop stop-color="#3f467a"/><stop offset=".47" stop-color="#6948bc"/><stop offset="1" stop-color="#168894"/>
+  </linearGradient>
+  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".85" fill="white" opacity=".105"/></pattern>
+ </defs>
+ <path d="M0 0H390V149C287 133 147 171 0 139Z" fill="url(#flow)" opacity=".4"/>
+ <path d="M0 0H390V139C270 158 107 126 0 146Z" fill="url(#flow)"/>
+ <path d="M0 0H390V139C270 158 107 126 0 146Z" fill="url(#grid)"/>
+ <g text-anchor="middle" transform="translate(195 0)" fill="white" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <text y="48" font-size="34" font-weight="bold" letter-spacing="-.8">Kaede Rei</text>
+  <text y="74" font-size="16" font-weight="bold" letter-spacing=".45">Robotics Developer</text>
+  <text y="101" font-size="13" fill="#f1efff">SCAU Undergraduate</text>
+  <text y="119" font-size="13" fill="#f1efff">AgroTech-SCAU Leadership Team</text>
+ </g>
+</svg>

@@ -1,7 +1,9 @@
 <!-- visual-profile-v3 -->
 <p align="right"><a href="README_zh.md">中文</a> · <strong>English</strong></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C55%3A6D28D9%2C100%3A0D9488&amp;height=190&amp;section=header&amp;text=Kaede%20Rei&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Robotics%20Developer&amp;descSize=18&amp;descAlignY=59&amp;animation=fadeIn" alt="Kaede Rei — Robotics Developer" width="100%" /></p>
-<p align="center"><sub>SCAU Undergraduate · AgroTech-SCAU Leadership Team</sub></p>
+<p align="center">
+  <img src="assets/profile/waving-header.svg" alt="Kaede Rei — Robotics Developer" width="100%" /><br />
+  <sub>SCAU Undergraduate · AgroTech-SCAU Leadership Team</sub>
+</p>
 <p align="center">
   <img src="assets/stack/robotic-arms.svg" alt="Robotic Arms" />
   <img src="assets/stack/embedded-software.svg" alt="Embedded Software" />

@@ -252,9 +252,7 @@
 <p align="center">
   <a href="https://kaede-rei.github.io/"><img src="assets/stack/website.svg" alt="Website" /></a>
   <a href="mailto:kaerei86@gmail.com"><img src="assets/stack/gmail.svg" alt="Gmail" /></a>
-  <a href="https://github.com/AgroTech-SCAU"><img src="assets/stack/agrotech-scau.svg" alt="AgroTech SCAU" /></a>
+  <a href="https://github.com/AgroTech-SCAU"><img src="assets/stack/agrotech-scau.svg" alt="AgroTech SCAU" /></a><br />
+  <a href="mailto:kaerei@foxmail.com">备用邮箱：kaerei@foxmail.com</a><br />
+  <img src="assets/profile/waving-footer.svg" alt="Profile footer" width="100%" />
 </p>
-
-<p align="center"><a href="mailto:kaerei@foxmail.com">备用邮箱：kaerei@foxmail.com</a></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0F172A%2C55%3A6D28D9%2C100%3A0D9488&amp;height=75&amp;section=footer" alt="Profile footer" width="100%" />
